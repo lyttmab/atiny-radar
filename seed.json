@@ -247,6 +247,99 @@
       "url": "https://x.com/KMStation",
       "notes": "GOLDEN HOUR : Part.6；12月15日通过 KMStation Mall App 公布中选名单，具体时间以官方为准。来源为 ATEEZ 官方转发的 KMS 招募公告镜像；请通过官方账号或 App 复核。",
       "verified": false
+    },
+    {
+      "id": "incheon-2027-01-22",
+      "title": "ZERO TO ALL · 仁川",
+      "store": "NOL World",
+      "city": "仁川 · NAVER ARENA at INSPIRE",
+      "type": "concert",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "members": "all",
+      "url": "https://world.nol.com/ticket/products/26015983",
+      "source_urls": [
+        "https://ateez.kqent.com/en/contents/6ae94a808d38027a8d6b8b65"
+      ],
+      "notes": "韩国时间；官方票务公告称202、214、314区暂未开放，后续另行公告。",
+      "verified": true
+    },
+    {
+      "id": "incheon-2027-01-23",
+      "title": "ZERO TO ALL · 仁川",
+      "store": "NOL World",
+      "city": "仁川 · NAVER ARENA at INSPIRE",
+      "type": "concert",
+      "date": "2027-01-23",
+      "time": "17:00",
+      "members": "all",
+      "url": "https://world.nol.com/ticket/products/26015983",
+      "source_urls": [
+        "https://ateez.kqent.com/en/contents/6ae94a808d38027a8d6b8b65"
+      ],
+      "notes": "韩国时间；官方票务公告称202、214、314区暂未开放，后续另行公告。",
+      "verified": true
+    },
+    {
+      "id": "incheon-2027-01-24",
+      "title": "ZERO TO ALL · 仁川",
+      "store": "NOL World",
+      "city": "仁川 · NAVER ARENA at INSPIRE",
+      "type": "concert",
+      "date": "2027-01-24",
+      "time": "16:00",
+      "members": "all",
+      "url": "https://world.nol.com/ticket/products/26015983",
+      "source_urls": [
+        "https://ateez.kqent.com/en/contents/6ae94a808d38027a8d6b8b65"
+      ],
+      "notes": "韩国时间；官方票务公告称202、214、314区暂未开放，后续另行公告。",
+      "verified": true
+    },
+    {
+      "id": "incheon-ticket-2026-12-03",
+      "title": "仁川巡演 · 韩国会员预售",
+      "store": "NOL World",
+      "type": "ticket",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "members": "all",
+      "url": "https://world.nol.com/ticket/products/26015983",
+      "source_urls": [
+        "https://ateez.kqent.com/en/contents/6ae94a808d38027a8d6b8b65"
+      ],
+      "notes": "韩国时间；开票日期，不是演出日期。",
+      "verified": true
+    },
+    {
+      "id": "incheon-ticket-2026-12-07",
+      "title": "仁川巡演 · 全球会员预售",
+      "store": "NOL World",
+      "type": "ticket",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "members": "all",
+      "url": "https://world.nol.com/ticket/products/26015983",
+      "source_urls": [
+        "https://ateez.kqent.com/en/contents/6ae94a808d38027a8d6b8b65"
+      ],
+      "notes": "韩国时间；开票日期，不是演出日期。",
+      "verified": true
+    },
+    {
+      "id": "incheon-ticket-2026-12-08",
+      "title": "仁川巡演 · 一般售票",
+      "store": "NOL World",
+      "type": "ticket",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "members": "all",
+      "url": "https://world.nol.com/ticket/products/26015983",
+      "source_urls": [
+        "https://ateez.kqent.com/en/contents/6ae94a808d38027a8d6b8b65"
+      ],
+      "notes": "韩国时间；开票日期，不是演出日期。",
+      "verified": true
     }
   ]
 }
