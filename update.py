@@ -6,8 +6,6 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
-BIAS='https://getbiaslog.com/fancall/ateez/'
-CUT='https://fancutcut.com/en/fansigns/ateez'
 JP='https://ateez-official.jp/contents/news/live'
 MEMBERS=['Hongjoong','Seonghwa','Yunho','Yeosang','San','Mingi','Wooyoung','Jongho']
 SESSION=requests.Session()
@@ -37,35 +35,6 @@ def links(base,pattern):
         title=' '.join(a.stripped_strings)
         if title or url not in found: found[url]=title
     return found
-def biaslog():
-    rows=[]
-    for url in list(links(BIAS,r'/fancall/ateez/[^/]+/?'))[:12]:
-        try:
-            txt=fetch(url).get_text('\n',strip=True)
-            for m in re.finditer(r'([^\n·]{2,100}?)\s*·\s*(20\d\d-\d\d-\d\d)\s*·\s*([^\n]{3,100})',txt):
-                who,day,title=(x.strip() for x in m.groups())
-                if not re.search(r'call|fansign|fan sign|one.day|photo',title,re.I): continue
-                try: date.fromisoformat(day)
-                except ValueError: continue
-                members='all' if 'whole group' in who.lower() else [x for x in MEMBERS if re.search(r'\b'+x+r'\b',who,re.I)] or 'unknown'
-                rows.append(make('biaslog',url,who+' · '+title,day,members=members))
-            time.sleep(.6)
-        except requests.RequestException: continue
-    if not rows: raise ValueError('No recognizable events')
-    return rows
-def fancutcut():
-    found=links(CUT,r'/en/fansigns/ateez/[^/]+/?')
-    if not found: raise ValueError('No recognizable event links')
-    rows=[]
-    for url,title in list(found.items())[:30]:
-        if not title or 'ended' in title.lower(): continue
-        day=None
-        try:
-            m=re.search(r'(?:event date|fansign date)\s*[:\n]?\s*(20\d\d-\d\d-\d\d)',fetch(url).get_text('\n',strip=True),re.I)
-            if m: day=date.fromisoformat(m.group(1)).isoformat()
-        except (requests.RequestException,ValueError): pass
-        rows.append(make('fancutcut',url,title,day));time.sleep(.6)
-    return rows
 def japan_news():
     rows=[]
     for url,title in links(JP,r'/contents/\d+/?').items():
@@ -100,9 +69,6 @@ def scan_x():
     return rows
 def announcement_key(e):
     # Group only source-identical announcements; don't assume two stores on one date are the same.
-    if e.get('origin')=='biaslog':
-        title=e.get('group_label') or e['title'].split(' · ',1)[-1].strip().casefold()
-        return ('biaslog',e.get('url'),e.get('date'),e.get('type'),title)
     if e.get('origin')=='x':
         return ('x',e.get('canonical_post_id') or e['id'])
     if e.get('origin')=='jp-news':
@@ -132,22 +98,15 @@ def deduplicate(rows):
         refs.update(x for x in (a.get('url'),e.get('url')) if x)
         a['source_urls']=sorted(refs)
         a['aliases']=sorted(set(a.get('aliases',[])+e.get('aliases',[])+[e['id']])- {a['id']})
-    for key,e in groups.items():
-        if key[0]=='biaslog':
-            if isinstance(e.get('members'),list) and len(e['members'])>1:
-                e['title']='1:1 视频签售 · '+str(len(e['members']))+' 位成员' if e.get('type')=='call' else key[-1]+' · '+str(len(e['members']))+' 位成员'
-                e['notes']='同一来源、日期及活动形式的成员记录已合并展示；具体主办方、轮次及是否与官方活动重复仍需核实。'
-                # Preserve the original event label for stable grouping on later runs.
-            e['group_label']=key[-1]
     return list(groups.values())
 
 def main():
     seed=load('seed.json')
     old=load('events.json') if (ROOT/'events.json').exists() else seed
-    events={e['id']:e for e in old['events']}
+    events={e['id']:e for e in old['events'] if e.get('origin') not in ('biaslog','fancutcut') and not any(x in e.get('url','').lower() for x in ('getbiaslog.com','fancutcut.com'))}
     events.update({e['id']:e for e in seed['events']})
     statuses=[]
-    for name,url,fn in [('Biaslog',BIAS,biaslog),('FanCutCut',CUT,fancutcut),('日本官网 LIVE',JP,japan_news),('X 官方账号扫描','https://x.com/ATEEZofficial',scan_x)]:
+    for name,url,fn in [('日本官网 LIVE',JP,japan_news),('X 官方账号扫描','https://x.com/ATEEZofficial',scan_x)]:
         try:
             if fn is scan_x and not os.environ.get('X_BEARER_TOKEN','').strip():
                 statuses.append({'name':name,'url':url,'status':'未配置 X API · 跳过'})
