@@ -235,6 +235,18 @@
       "url": "https://ateez-official.jp/contents/1135828",
       "notes": "此日期是年费会员入会手续截止，不是升级票申请截止。",
       "verified": true
+    },
+    {
+      "id": "kms-20261223-call",
+      "title": "KMStation 1:1 视频签售",
+      "store": "KMStation",
+      "type": "call",
+      "date": "2026-12-23",
+      "deadline": "2026-12-13T23:59:00+08:00",
+      "members": "all",
+      "url": "https://x.com/KMStation",
+      "notes": "GOLDEN HOUR : Part.6；12月15日通过 KMStation Mall App 公布中选名单，具体时间以官方为准。来源为 ATEEZ 官方转发的 KMS 招募公告镜像；请通过官方账号或 App 复核。",
+      "verified": false
     }
   ]
 }
