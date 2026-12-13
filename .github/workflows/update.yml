@@ -21,8 +21,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - run: python -m unittest test_ai_parser.py
       - run: python update.py
         env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AI_MAX_PER_RUN: '12'
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
       - name: Persist data
         run: |
