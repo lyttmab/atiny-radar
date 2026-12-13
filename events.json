@@ -2,16 +2,6 @@
   "updated": "2026-12-13T08:56:06.017716+00:00",
   "sources": [
     {
-      "name": "Biaslog",
-      "url": "https://getbiaslog.com/fancall/ateez/",
-      "status": "扫描成功 · 0 条新增候选"
-    },
-    {
-      "name": "FanCutCut",
-      "url": "https://fancutcut.com/en/fansigns/ateez",
-      "status": "扫描成功 · 0 条新增候选"
-    },
-    {
       "name": "日本官网 LIVE",
       "url": "https://ateez-official.jp/contents/news/live",
       "status": "扫描成功 · 0 条新增候选"
@@ -255,41 +245,6 @@
       "url": "https://ateez-official.jp/contents/1135828",
       "notes": "此日期是年费会员入会手续截止，不是升级票申请截止。",
       "verified": true
-    },
-    {
-      "id": "biaslog-dff98bcccc547a2d21",
-      "title": "1:1 视频签售 · 8 位成员",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "Hongjoong",
-        "Seonghwa",
-        "Yunho",
-        "Yeosang",
-        "San",
-        "Mingi",
-        "Wooyoung",
-        "Jongho"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "同一来源、日期及活动形式的成员记录已合并展示；具体主办方、轮次及是否与官方活动重复仍需核实。",
-      "verified": false,
-      "origin": "biaslog",
-      "source_urls": [
-        "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/"
-      ],
-      "aliases": [
-        "biaslog-206e194c2d3f1d782a",
-        "biaslog-2b6a124670f00ef100",
-        "biaslog-571c587c681442bcf2",
-        "biaslog-a8e5ec060c3215d960",
-        "biaslog-b91bb3f0d68e84b9ac",
-        "biaslog-c23e8c07ab02b0f6b9",
-        "biaslog-ea3c38998861908575"
-      ],
-      "group_label": "1:1 video call"
     },
     {
       "id": "jp-news-d1636c2da9111bb7e6",
