@@ -1,0 +1,240 @@
+{
+  "updated": "2026-12-13T16:52:00+09:00",
+  "sources": [
+    {
+      "name": "ATEEZ 官方 X",
+      "url": "https://x.com/ATEEZofficial",
+      "status": "待配置 X API"
+    },
+    {
+      "name": "ATEEZ 日本官方 X",
+      "url": "https://x.com/ATEEZofficialjp",
+      "status": "待配置 X API"
+    },
+    {
+      "name": "ATEEZ 韩国官网",
+      "url": "https://ateez.kqent.com/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "日本官网 LIVE 公告",
+      "url": "https://ateez-official.jp/contents/news/live",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "ATEEZ 巡演网站",
+      "url": "https://ateezlive.com/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "AEG Presents Asia",
+      "url": "https://x.com/aegpresentsasia",
+      "status": "待配置 X API"
+    },
+    {
+      "name": "AEG Presents",
+      "url": "https://x.com/AEGPresents",
+      "status": "待配置 X API"
+    },
+    {
+      "name": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/ateez-tickets/artist/2595862",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "AXS",
+      "url": "https://www.axs.com/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "Live Nation",
+      "url": "https://www.livenation.com/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "罗森票务",
+      "url": "https://l-tike.com/concert/mevent/?mid=642308",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "Universal Music Japan",
+      "url": "https://www.universal-music.co.jp/ateez/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "Apple Music 韩国唱片店",
+      "url": "https://x.com/applemusic_m",
+      "status": "待配置 X API"
+    },
+    {
+      "name": "fromm store",
+      "url": "https://x.com/fromm_store",
+      "status": "待配置 X API"
+    },
+    {
+      "name": "hellolive",
+      "url": "https://hellolive.tv/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "Musicplant",
+      "url": "https://www.musicplant.co.kr/",
+      "status": "官方入口 · 人工复核"
+    },
+    {
+      "name": "Spotify Korea",
+      "url": "https://x.com/SpotifyKR",
+      "status": "待配置 X API"
+    }
+  ],
+  "events": [
+    {
+      "id": "kpopstore-1217",
+      "title": "1:1 扭扭棒娃娃制作",
+      "store": "KPOP STORE",
+      "type": "special",
+      "date": "2026-12-17",
+      "deadline": "2026-12-02T23:59:00+09:00",
+      "members": "all",
+      "url": "https://url.kr/44b859",
+      "notes": "与成员一起选择配件，由成员制作；具体时间另行通知。",
+      "verified": true
+    },
+    {
+      "id": "apple-1219-meet",
+      "title": "校服造型线下签售",
+      "store": "Apple Music",
+      "type": "meet",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "members": "all",
+      "url": "https://abit.ly/b9hr5dk",
+      "notes": "韩国时间 20:00；校服造型。",
+      "verified": true
+    },
+    {
+      "id": "apple-1219-call",
+      "title": "校服造型 1:1 视频签售",
+      "store": "Apple Music",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "members": "all",
+      "url": "https://abit.ly/4lmmfuf",
+      "notes": "线下签售结束后；链接为友荣应募入口。",
+      "verified": true
+    },
+    {
+      "id": "hello-1220-meet",
+      "title": "One Day Class · 咕卡",
+      "store": "hellolive",
+      "type": "special",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "result": "2026-12-10T17:00:00+09:00",
+      "members": "all",
+      "url": "https://hellolive.tv/detail/1653",
+      "notes": "1:1 小卡套装饰；每位成员10名中签者。",
+      "verified": true
+    },
+    {
+      "id": "hello-1220-call",
+      "title": "MEET&CALL 1:1 视频签售",
+      "store": "hellolive",
+      "type": "call",
+      "date": "2026-12-20",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "result": "2026-12-10T17:00:00+09:00",
+      "members": "all",
+      "url": "https://hellolive.tv/detail/1653",
+      "notes": "视频签售具体时间以主办方通知为准。",
+      "verified": true
+    },
+    {
+      "id": "musicplant-1221",
+      "title": "双人视频签售 · 友荣 & 钟浩等",
+      "store": "Musicplant",
+      "type": "unit",
+      "date": "2026-12-21",
+      "deadline": "2026-12-06T23:59:00+09:00",
+      "members": "all",
+      "url": "https://bit.ly/3XNERj3",
+      "notes": "四组双人视频通话，每组10人；友荣与钟浩一组。",
+      "verified": true
+    },
+    {
+      "id": "fromm-dec",
+      "title": "1:1 视频签售 · 爆米花特典",
+      "store": "fromm store",
+      "type": "call",
+      "date": null,
+      "deadline": "2026-12-12T23:59:00+09:00",
+      "members": "all",
+      "url": "https://bit.ly/49GfLW6",
+      "notes": "活动日期尚未核实。",
+      "verified": true
+    },
+    {
+      "id": "zero-jp-2027-02-02",
+      "title": "ZERO TO ALL · 东京",
+      "store": "日本官方巡演",
+      "type": "concert",
+      "date": "2027-02-02",
+      "deadline": null,
+      "members": "all",
+      "url": "https://ateez-official.jp/contents/1117296?tag=all",
+      "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
+      "verified": true
+    },
+    {
+      "id": "zero-jp-2027-02-03",
+      "title": "ZERO TO ALL · 东京",
+      "store": "日本官方巡演",
+      "type": "concert",
+      "date": "2027-02-03",
+      "deadline": null,
+      "members": "all",
+      "url": "https://ateez-official.jp/contents/1117296?tag=all",
+      "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
+      "verified": true
+    },
+    {
+      "id": "zero-jp-2027-02-13",
+      "title": "ZERO TO ALL · 神户",
+      "store": "日本官方巡演",
+      "type": "concert",
+      "date": "2027-02-13",
+      "deadline": null,
+      "members": "all",
+      "url": "https://ateez-official.jp/contents/1117296?tag=all",
+      "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
+      "verified": true
+    },
+    {
+      "id": "zero-jp-2027-02-14",
+      "title": "ZERO TO ALL · 神户",
+      "store": "日本官方巡演",
+      "type": "concert",
+      "date": "2027-02-14",
+      "deadline": null,
+      "members": "all",
+      "url": "https://ateez-official.jp/contents/1117296?tag=all",
+      "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
+      "verified": true
+    },
+    {
+      "id": "zero-jp-upgrade-member",
+      "title": "日本巡演升级票 · 年费会员资格截止",
+      "store": "日本官方巡演",
+      "type": "ticket",
+      "date": null,
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "members": "all",
+      "url": "https://ateez-official.jp/contents/1135828",
+      "notes": "此日期是年费会员入会手续截止，不是升级票申请截止。",
+      "verified": true
+    }
+  ]
+}
