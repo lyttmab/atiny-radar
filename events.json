@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-13T16:52:00+09:00",
+  "updated": "2026-12-13T08:24:24.413781+00:00",
   "sources": [
+    {
+      "name": "Biaslog",
+      "url": "https://getbiaslog.com/fancall/ateez/",
+      "status": "扫描成功 · 8 条新增候选"
+    },
+    {
+      "name": "FanCutCut",
+      "url": "https://fancutcut.com/en/fansigns/ateez",
+      "status": "扫描成功 · 0 条新增候选"
+    },
+    {
+      "name": "日本官网 LIVE",
+      "url": "https://ateez-official.jp/contents/news/live",
+      "status": "扫描成功 · 10 条新增候选"
+    },
+    {
+      "name": "X 官方账号扫描",
+      "url": "https://x.com/ATEEZofficial",
+      "status": "未配置 X API · 跳过"
+    },
     {
       "name": "ATEEZ 官方 X",
       "url": "https://x.com/ATEEZofficial",
@@ -235,6 +255,256 @@
       "url": "https://ateez-official.jp/contents/1135828",
       "notes": "此日期是年费会员入会手续截止，不是升级票申请截止。",
       "verified": true
+    },
+    {
+      "id": "biaslog-dff98bcccc547a2d21",
+      "title": "Hongjoong · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Hongjoong"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-ea3c38998861908575",
+      "title": "Seonghwa · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Seonghwa"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-571c587c681442bcf2",
+      "title": "Yunho · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Yunho"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-2b6a124670f00ef100",
+      "title": "Yeosang · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Yeosang"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-c23e8c07ab02b0f6b9",
+      "title": "San · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "San"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-a8e5ec060c3215d960",
+      "title": "Mingi · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Mingi"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-b91bb3f0d68e84b9ac",
+      "title": "Wooyoung · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Wooyoung"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "biaslog-206e194c2d3f1d782a",
+      "title": "Jongho · 1:1 video call",
+      "store": "",
+      "type": "call",
+      "date": "2026-12-19",
+      "deadline": null,
+      "members": [
+        "Jongho"
+      ],
+      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "biaslog"
+    },
+    {
+      "id": "jp-news-d1636c2da9111bb7e6",
+      "title": "2026.12.10 LIVE 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN アップグレードチケットのご案内",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1135828",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-59d27ca5f83e252c77",
+      "title": "2026.12.01 LIVE 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN FC年間・月額会員先行＜2次＞受付のご案内",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1131955",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-da8c7249c7f445d224",
+      "title": "2026.11.06 LIVE 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN FC年間会員先行＜１次＞受付のご案内 (11/6更新)",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1123026",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-33c8f24e474f321ea5",
+      "title": "2026.10.10 LIVE 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN開催決定！",
+      "store": "ATEEZ JAPAN",
+      "type": "concert",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1117296",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-2c9fbff155b38c4d2c",
+      "title": "2026.07.17 LIVE 2026 ATEEZ FANMEETING ATINY’S VOYAGE : TINY MYSTERY IN JAPAN 各種チケット先行のご案内 (※7/17更新)",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1083651",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-662ff14c46abb3f7b1",
+      "title": "2026.07.06 LIVE 2026 ATEEZ FANMEETING ATINY’S VOYAGE : TINY MYSTERY IN JAPAN アップグレードチケットのご案内",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1088755",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-c3fee3d5512176af69",
+      "title": "2026.06.09 LIVE 2026 ATEEZ FANMEETING ATINY’S VOYAGE : TINY MYSTERY IN JAPAN FC年間・月額会員先行＜2次＞受付のご案内",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1081272",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-0e1bf57ddb6f31677a",
+      "title": "2026.05.12 LIVE 2026 ATEEZ FANMEETING ATINY’S VOYAGE : TINY MYSTERY IN JAPAN FC年間会員先行＜１次＞受付のご案内",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1072561",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-5d1c220deac1203a65",
+      "title": "2026.04.28 LIVE 2026 ATEEZ FANMEETING ATINY’S VOYAGE : TINY MYSTERY IN JAPAN 開催決定！ (※5/7追記)",
+      "store": "ATEEZ JAPAN",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1068934",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
+    },
+    {
+      "id": "jp-news-9ad356fddb54015713",
+      "title": "2026.02.04 LIVE 『マイナビ presents The Performance』出演決定！ ATEEZ JAPAN OFFICIAL FANCLUB先行も本日12時よりスタート！(※2/4追記)",
+      "store": "ATEEZ JAPAN",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://ateez-official.jp/contents/1033287",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "jp-news"
     }
   ]
 }
