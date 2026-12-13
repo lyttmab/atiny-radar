@@ -211,7 +211,10 @@
       "members": "all",
       "url": "https://ateez-official.jp/contents/1117296?tag=all",
       "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
-      "verified": true
+      "verified": true,
+      "source_urls": [
+        "https://ateez-official.jp/contents/1117296"
+      ]
     },
     {
       "id": "zero-jp-2027-02-03",
@@ -223,7 +226,10 @@
       "members": "all",
       "url": "https://ateez-official.jp/contents/1117296?tag=all",
       "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
-      "verified": true
+      "verified": true,
+      "source_urls": [
+        "https://ateez-official.jp/contents/1117296"
+      ]
     },
     {
       "id": "zero-jp-2027-02-13",
@@ -235,7 +241,10 @@
       "members": "all",
       "url": "https://ateez-official.jp/contents/1117296?tag=all",
       "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
-      "verified": true
+      "verified": true,
+      "source_urls": [
+        "https://ateez-official.jp/contents/1117296"
+      ]
     },
     {
       "id": "zero-jp-2027-02-14",
@@ -247,7 +256,10 @@
       "members": "all",
       "url": "https://ateez-official.jp/contents/1117296?tag=all",
       "notes": "日本官方公布的演出日期；票务及开演时间请核对公告。",
-      "verified": true
+      "verified": true,
+      "source_urls": [
+        "https://ateez-official.jp/contents/1117296"
+      ]
     },
     {
       "id": "zero-jp-upgrade-member",
@@ -259,20 +271,13 @@
       "members": "all",
       "url": "https://ateez-official.jp/contents/1135828",
       "notes": "此日期是年费会员入会手续截止，不是升级票申请截止。",
-      "verified": true
-    },
-    {
-      "id": "jp-news-d1636c2da9111bb7e6",
-      "title": "2026.12.10 LIVE 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN アップグレードチケットのご案内",
-      "store": "ATEEZ JAPAN",
-      "type": "ticket",
-      "date": null,
-      "deadline": null,
-      "members": "unknown",
-      "url": "https://ateez-official.jp/contents/1135828",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "jp-news"
+      "verified": true,
+      "source_urls": [
+        "https://ateez-official.jp/contents/1135828"
+      ],
+      "aliases": [
+        "jp-news-d1636c2da9111bb7e6"
+      ]
     },
     {
       "id": "jp-news-59d27ca5f83e252c77",
@@ -296,19 +301,6 @@
       "deadline": null,
       "members": "unknown",
       "url": "https://ateez-official.jp/contents/1123026",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "jp-news"
-    },
-    {
-      "id": "jp-news-33c8f24e474f321ea5",
-      "title": "2026.10.10 LIVE 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN開催決定！",
-      "store": "ATEEZ JAPAN",
-      "type": "concert",
-      "date": null,
-      "deadline": null,
-      "members": "unknown",
-      "url": "https://ateez-official.jp/contents/1117296",
       "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
       "verified": false,
       "origin": "jp-news"
@@ -639,9 +631,16 @@
       "date": "2026-12-23",
       "deadline": "2026-12-13T23:59:00+08:00",
       "members": "all",
-      "url": "https://x.com/KMStation",
+      "url": "https://x.com/KMStation/status/2130849614475706606",
       "notes": "GOLDEN HOUR : Part.6；12月15日通过 KMStation Mall App 公布中选名单，具体时间以官方为准。来源为 ATEEZ 官方转发的 KMS 招募公告镜像；请通过官方账号或 App 复核。",
-      "verified": false
+      "verified": false,
+      "source_urls": [
+        "https://x.com/KMStation/status/2130849614475706606",
+        "https://x.com/i/web/status/2130849614475706606"
+      ],
+      "aliases": [
+        "x-2130849614475706606"
+      ]
     },
     {
       "id": "incheon-2027-01-22",
@@ -1023,27 +1022,6 @@
         "x-2130550514807181791",
         "x-2130558599504257032"
       ]
-    },
-    {
-      "id": "x-2130849614475706606",
-      "title": "视频签售 · @KMStation",
-      "store": "@KMStation",
-      "type": "call",
-      "date": "2026-12-23",
-      "deadline": null,
-      "members": "unknown",
-      "url": "https://x.com/KMStation/status/2130849614475706606",
-      "notes": "免费规则解析 · 待核实。具体时间或时区待确认。 请查看原始公告。",
-      "verified": false,
-      "origin": "x",
-      "canonical_post_id": "2130849614475706606",
-      "source_urls": [
-        "https://x.com/KMStation/status/2130849614475706606",
-        "https://x.com/i/web/status/2130849614475706606"
-      ],
-      "rule_parsed": true,
-      "start": null,
-      "result": null
     }
   ],
   "ai_cache": []
