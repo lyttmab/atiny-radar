@@ -1,9 +1,14 @@
 name: Refresh ATINY Radar
 on:
   schedule:
-    - cron: '0 8,20 * * *'
+    - cron: '7 8,20 * * *'
       timezone: 'America/Los_Angeles'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/workflows/update.yml'
 permissions:
   contents: write
   pages: write
@@ -18,17 +23,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+        if: github.event_name != 'push'
       - run: python -m unittest test_ai_parser.py test_rule_parser.py
+        if: github.event_name != 'push'
       - run: python update.py
+        if: github.event_name != 'push'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ENABLE_PAID_AI: '0'
           AI_MAX_PER_RUN: '12'
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
       - name: Persist data
+        if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
