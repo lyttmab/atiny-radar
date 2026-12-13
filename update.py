@@ -108,6 +108,35 @@ def deduplicate(rows):
         a['aliases']=sorted(set(a.get('aliases',[])+e.get('aliases',[])+[e['id']])- {a['id']})
     return list(groups.values())
 
+def merge_known_notices(rows):
+    """Explicit alias mapping only; shared dates alone never identify an event."""
+    rows={e['id']:dict(e) for e in rows}
+    # This exact KMS notice was identified as the same manually entered video call.
+    for target,duplicate in [('kms-20261223-call','x-2130849614475706606')]:
+        if target not in rows or duplicate not in rows: continue
+        a,b=rows[target],rows.pop(duplicate)
+        a['source_urls']=sorted(set(a.get('source_urls',[])+b.get('source_urls',[])+[b['url']]))
+        a['aliases']=sorted(set(a.get('aliases',[])+b.get('aliases',[])+[duplicate]))
+        a['url']=b['url']
+    # A Japanese listing that points to an existing event is a source, not another event.
+    def canonical_url(url):
+        p=urlparse(url or '')
+        return (p.netloc.lower(),p.path.rstrip('/'))
+    known={}
+    for e in rows.values():
+        if e.get('origin') not in ('x','jp-news') and e.get('url'):
+            known.setdefault(canonical_url(e['url']),[]).append(e)
+    for eid,e in list(rows.items()):
+        if e.get('origin')!='jp-news': continue
+        targets=known.get(canonical_url(e.get('url')),[])
+        if not targets: continue
+        for a in targets:
+            a['source_urls']=sorted(set(a.get('source_urls',[])+[e['url']]))
+        if len(targets)==1:
+            targets[0]['aliases']=sorted(set(targets[0].get('aliases',[])+[eid]))
+        del rows[eid]
+    return list(rows.values())
+
 def main():
     seed=load('seed.json')
     old=load('events.json') if (ROOT/'events.json').exists() else seed
@@ -163,7 +192,7 @@ def main():
     statuses.append({'name':'免费文字规则解析','url':'https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py','status':f'已处理 {rule_count} 条公告'})
     statuses.append({'name':'AI 公告解析','url':'https://platform.openai.com/','status':f'尝试 {attempts} 条 · 生成 {parsed} 条活动 · 失败 {failed} 条' if ai_enabled else '默认关闭 · 无 OpenAI API 调用'})
     statuses.extend({'name':x['name'],'url':x['url'],'status':('X 扫描见上方状态' if os.environ.get('X_BEARER_TOKEN') else '待配置 X API') if x.get('handle') else '官方入口 · 人工复核'} for x in load('sources.json'))
-    out={'updated':datetime.now(timezone.utc).isoformat(),'sources':statuses,'events':deduplicate(events.values()),'ai_cache':sorted(ai_cache)}
+    out={'updated':datetime.now(timezone.utc).isoformat(),'sources':statuses,'events':merge_known_notices(deduplicate(events.values())),'ai_cache':sorted(ai_cache)}
     (ROOT/'events.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/'events.js').write_text('window.RADAR_DATA='+json.dumps(out,ensure_ascii=False).replace('</','<\\/')+';\n',encoding='utf-8')
     print(statuses)
