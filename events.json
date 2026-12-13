@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:56:06.017716+00:00",
+  "updated": "2026-12-13T09:14:34.160736+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,7 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 21 条新增候选"
+      "status": "扫描成功 · 17 条新增候选"
+    },
+    {
+      "name": "AI 公告解析",
+      "url": "https://platform.openai.com/",
+      "status": "尝试 12 条 · 生成 0 条活动 · 失败 12 条"
     },
     {
       "name": "ATEEZ 官方 X",
@@ -453,7 +458,11 @@
       "canonical_post_id": "2130965441644531741",
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2130981954078265521",
+        "https://x.com/TSUTAYA_Music/status/2130965441644531741",
         "https://x.com/i/web/status/2130965441644531741"
+      ],
+      "aliases": [
+        "x-2130965441644531741"
       ]
     },
     {
@@ -471,7 +480,11 @@
       "canonical_post_id": "2130954692398334096",
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2130981908163240197",
+        "https://x.com/Neowing_info/status/2130954692398334096",
         "https://x.com/i/web/status/2130954692398334096"
+      ],
+      "aliases": [
+        "x-2130954692398334096"
       ]
     },
     {
@@ -489,7 +502,11 @@
       "canonical_post_id": "2130964196389253301",
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2130981770023834086",
-        "https://x.com/i/web/status/2130964196389253301"
+        "https://x.com/i/web/status/2130964196389253301",
+        "https://x.com/rakutenbooks/status/2130964196389253301"
+      ],
+      "aliases": [
+        "x-2130964196389253301"
       ]
     },
     {
@@ -506,8 +523,12 @@
       "origin": "x",
       "canonical_post_id": "2130950661479006412",
       "source_urls": [
+        "https://x.com/7_netshopping/status/2130950661479006412",
         "https://x.com/ATEEZofficialjp/status/2130956520842264607",
         "https://x.com/i/web/status/2130950661479006412"
+      ],
+      "aliases": [
+        "x-2130950661479006412"
       ]
     },
     {
@@ -525,7 +546,11 @@
       "canonical_post_id": "2130952624644239828",
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2130956289757040859",
+        "https://x.com/HMV_Kpop/status/2130952624644239828",
         "https://x.com/i/web/status/2130952624644239828"
+      ],
+      "aliases": [
+        "x-2130952624644239828"
       ]
     },
     {
@@ -543,7 +568,11 @@
       "canonical_post_id": "2130953164417556611",
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2130956233624649906",
+        "https://x.com/TOWER_KPop/status/2130953164417556611",
         "https://x.com/i/web/status/2130953164417556611"
+      ],
+      "aliases": [
+        "x-2130953164417556611"
       ]
     },
     {
@@ -561,7 +590,11 @@
       "canonical_post_id": "2130951357201101285",
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2130956190515646855",
+        "https://x.com/UM_STORE_JP/status/2130951357201101285",
         "https://x.com/i/web/status/2130951357201101285"
+      ],
+      "aliases": [
+        "x-2130951357201101285"
       ]
     },
     {
@@ -655,7 +688,11 @@
       "canonical_post_id": "2130558066496348590",
       "source_urls": [
         "https://x.com/ATEEZofficial/status/2130560302337110247",
+        "https://x.com/Makestarcorp/status/2130558066496348590",
         "https://x.com/i/web/status/2130558066496348590"
+      ],
+      "aliases": [
+        "x-2130558066496348590"
       ]
     },
     {
@@ -673,7 +710,11 @@
       "canonical_post_id": "2130550514807181791",
       "source_urls": [
         "https://x.com/ATEEZofficial/status/2130558599504257032",
+        "https://x.com/hellolivetv/status/2130550514807181791",
         "https://x.com/i/web/status/2130550514807181791"
+      ],
+      "aliases": [
+        "x-2130550514807181791"
       ]
     },
     {
@@ -711,6 +752,97 @@
         "https://x.com/musicplant_kr/status/2129501097505026418",
         "https://x.com/i/web/status/2129501097505026418"
       ]
+    },
+    {
+      "id": "x-2131399903909925035",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2131399903909925035",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2131399903909925035",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2131399903909925035",
+        "https://x.com/i/web/status/2131399903909925035"
+      ]
+    },
+    {
+      "id": "x-2131399857831383495",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2131399857831383495",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2131399857831383495",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2131399857831383495",
+        "https://x.com/i/web/status/2131399857831383495"
+      ]
+    },
+    {
+      "id": "x-2130950764839530578",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130950764839530578",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130950764839530578",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130950764839530578",
+        "https://x.com/i/web/status/2130950764839530578"
+      ]
+    },
+    {
+      "id": "x-2130681542435598351",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "special",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2130681542435598351",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130681542435598351",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2130681542435598351",
+        "https://x.com/i/web/status/2130681542435598351"
+      ]
+    },
+    {
+      "id": "x-2130542971841912928",
+      "title": "X 公告候选 · @Withmuu_twt",
+      "store": "@Withmuu_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/Withmuu_twt/status/2130542971841912928",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130542971841912928",
+      "source_urls": [
+        "https://x.com/Withmuu_twt/status/2130542971841912928",
+        "https://x.com/i/web/status/2130542971841912928"
+      ]
     }
-  ]
+  ],
+  "ai_cache": []
 }
