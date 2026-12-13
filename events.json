@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T08:24:24.413781+00:00",
+  "updated": "2026-12-13T08:56:06.017716+00:00",
   "sources": [
     {
       "name": "Biaslog",
       "url": "https://getbiaslog.com/fancall/ateez/",
-      "status": "扫描成功 · 8 条新增候选"
+      "status": "扫描成功 · 0 条新增候选"
     },
     {
       "name": "FanCutCut",
@@ -14,22 +14,22 @@
     {
       "name": "日本官网 LIVE",
       "url": "https://ateez-official.jp/contents/news/live",
-      "status": "扫描成功 · 10 条新增候选"
+      "status": "扫描成功 · 0 条新增候选"
     },
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "未配置 X API · 跳过"
+      "status": "扫描成功 · 21 条新增候选"
     },
     {
       "name": "ATEEZ 官方 X",
       "url": "https://x.com/ATEEZofficial",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "ATEEZ 日本官方 X",
       "url": "https://x.com/ATEEZofficialjp",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "ATEEZ 韩国官网",
@@ -49,12 +49,12 @@
     {
       "name": "AEG Presents Asia",
       "url": "https://x.com/aegpresentsasia",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "AEG Presents",
       "url": "https://x.com/AEGPresents",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "Ticketmaster",
@@ -84,12 +84,12 @@
     {
       "name": "Apple Music 韩国唱片店",
       "url": "https://x.com/applemusic_m",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "fromm store",
       "url": "https://x.com/fromm_store",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "hellolive",
@@ -98,13 +98,13 @@
     },
     {
       "name": "Musicplant",
-      "url": "https://www.musicplant.co.kr/",
-      "status": "官方入口 · 人工复核"
+      "url": "https://x.com/musicplant_kr",
+      "status": "X 扫描见上方状态"
     },
     {
       "name": "Spotify Korea",
       "url": "https://x.com/SpotifyKR",
-      "status": "待配置 X API"
+      "status": "X 扫描见上方状态"
     }
   ],
   "events": [
@@ -258,123 +258,38 @@
     },
     {
       "id": "biaslog-dff98bcccc547a2d21",
-      "title": "Hongjoong · 1:1 video call",
+      "title": "1:1 视频签售 · 8 位成员",
       "store": "",
       "type": "call",
       "date": "2026-12-19",
       "deadline": null,
       "members": [
-        "Hongjoong"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-ea3c38998861908575",
-      "title": "Seonghwa · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "Seonghwa"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-571c587c681442bcf2",
-      "title": "Yunho · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "Yunho"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-2b6a124670f00ef100",
-      "title": "Yeosang · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "Yeosang"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-c23e8c07ab02b0f6b9",
-      "title": "San · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "San"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-a8e5ec060c3215d960",
-      "title": "Mingi · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "Mingi"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-b91bb3f0d68e84b9ac",
-      "title": "Wooyoung · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
-        "Wooyoung"
-      ],
-      "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
-      "verified": false,
-      "origin": "biaslog"
-    },
-    {
-      "id": "biaslog-206e194c2d3f1d782a",
-      "title": "Jongho · 1:1 video call",
-      "store": "",
-      "type": "call",
-      "date": "2026-12-19",
-      "deadline": null,
-      "members": [
+        "Hongjoong",
+        "Seonghwa",
+        "Yunho",
+        "Yeosang",
+        "San",
+        "Mingi",
+        "Wooyoung",
         "Jongho"
       ],
       "url": "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/",
-      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "notes": "同一来源、日期及活动形式的成员记录已合并展示；具体主办方、轮次及是否与官方活动重复仍需核实。",
       "verified": false,
-      "origin": "biaslog"
+      "origin": "biaslog",
+      "source_urls": [
+        "https://getbiaslog.com/fancall/ateez/golden-hour-part-6/"
+      ],
+      "aliases": [
+        "biaslog-206e194c2d3f1d782a",
+        "biaslog-2b6a124670f00ef100",
+        "biaslog-571c587c681442bcf2",
+        "biaslog-a8e5ec060c3215d960",
+        "biaslog-b91bb3f0d68e84b9ac",
+        "biaslog-c23e8c07ab02b0f6b9",
+        "biaslog-ea3c38998861908575"
+      ],
+      "group_label": "1:1 video call"
     },
     {
       "id": "jp-news-d1636c2da9111bb7e6",
@@ -505,6 +420,342 @@
       "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
       "verified": false,
       "origin": "jp-news"
+    },
+    {
+      "id": "x-2131961707237163500",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2131961707237163500",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2131947225484067276",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2131961707237163500",
+        "https://x.com/applemusic_m/status/2131947225484067276",
+        "https://x.com/i/web/status/2131947225484067276"
+      ],
+      "aliases": [
+        "x-2131947225484067276"
+      ]
+    },
+    {
+      "id": "x-2131590277932659016",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2131590277932659016",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2131584848049635669",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2131590277932659016",
+        "https://x.com/fromm_store/status/2131584848049635669",
+        "https://x.com/i/web/status/2131584848049635669"
+      ],
+      "aliases": [
+        "x-2131584848049635669"
+      ]
+    },
+    {
+      "id": "x-2131238297121034374",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2131238297121034374",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2131238297121034374",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2131238297121034374",
+        "https://x.com/i/web/status/2131238297121034374"
+      ]
+    },
+    {
+      "id": "x-2130981954078265521",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130981954078265521",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130965441644531741",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130981954078265521",
+        "https://x.com/i/web/status/2130965441644531741"
+      ]
+    },
+    {
+      "id": "x-2130981908163240197",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130981908163240197",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130954692398334096",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130981908163240197",
+        "https://x.com/i/web/status/2130954692398334096"
+      ]
+    },
+    {
+      "id": "x-2130981770023834086",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130981770023834086",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130964196389253301",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130981770023834086",
+        "https://x.com/i/web/status/2130964196389253301"
+      ]
+    },
+    {
+      "id": "x-2130956520842264607",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130956520842264607",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130950661479006412",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130956520842264607",
+        "https://x.com/i/web/status/2130950661479006412"
+      ]
+    },
+    {
+      "id": "x-2130956289757040859",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130956289757040859",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130952624644239828",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130956289757040859",
+        "https://x.com/i/web/status/2130952624644239828"
+      ]
+    },
+    {
+      "id": "x-2130956233624649906",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130956233624649906",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130953164417556611",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130956233624649906",
+        "https://x.com/i/web/status/2130953164417556611"
+      ]
+    },
+    {
+      "id": "x-2130956190515646855",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130956190515646855",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130951357201101285",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130956190515646855",
+        "https://x.com/i/web/status/2130951357201101285"
+      ]
+    },
+    {
+      "id": "x-2130951485215433058",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "concert",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130951485215433058",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130951485215433058",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130951485215433058",
+        "https://x.com/i/web/status/2130951485215433058"
+      ]
+    },
+    {
+      "id": "x-2130906477779136702",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2130906477779136702",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130905357861941251",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2130906477779136702",
+        "https://x.com/fromm_store/status/2130905357861941251",
+        "https://x.com/i/web/status/2130905357861941251"
+      ],
+      "aliases": [
+        "x-2130905357861941251"
+      ]
+    },
+    {
+      "id": "x-2130860068425900417",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2130860068425900417",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130860068425900417",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2130860068425900417",
+        "https://x.com/i/web/status/2130860068425900417"
+      ]
+    },
+    {
+      "id": "x-2130588283402957157",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2130588283402957157",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130588283402957157",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2130588283402957157",
+        "https://x.com/i/web/status/2130588283402957157"
+      ]
+    },
+    {
+      "id": "x-2130560302337110247",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2130560302337110247",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130558066496348590",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2130560302337110247",
+        "https://x.com/i/web/status/2130558066496348590"
+      ]
+    },
+    {
+      "id": "x-2130558599504257032",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2130558599504257032",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130550514807181791",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2130558599504257032",
+        "https://x.com/i/web/status/2130550514807181791"
+      ]
+    },
+    {
+      "id": "x-2130317412495151594",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "concert",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2130317412495151594",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2130317412495151594",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2130317412495151594",
+        "https://x.com/i/web/status/2130317412495151594"
+      ]
+    },
+    {
+      "id": "x-2129501097505026418",
+      "title": "X 公告候选 · @musicplant_kr",
+      "store": "@musicplant_kr",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/musicplant_kr/status/2129501097505026418",
+      "notes": "自动发现；请打开原文核对活动日期和报名时间。公告发布日期不代表活动日期。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2129501097505026418",
+      "source_urls": [
+        "https://x.com/musicplant_kr/status/2129501097505026418",
+        "https://x.com/i/web/status/2129501097505026418"
+      ]
     }
   ]
 }
