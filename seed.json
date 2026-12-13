@@ -244,9 +244,16 @@
       "date": "2026-12-23",
       "deadline": "2026-12-13T23:59:00+08:00",
       "members": "all",
-      "url": "https://x.com/KMStation",
+      "url": "https://x.com/KMStation/status/2130849614475706606",
       "notes": "GOLDEN HOUR : Part.6；12月15日通过 KMStation Mall App 公布中选名单，具体时间以官方为准。来源为 ATEEZ 官方转发的 KMS 招募公告镜像；请通过官方账号或 App 复核。",
-      "verified": false
+      "verified": false,
+      "source_urls": [
+        "https://x.com/KMStation/status/2130849614475706606",
+        "https://x.com/i/web/status/2130849614475706606"
+      ],
+      "aliases": [
+        "x-2130849614475706606"
+      ]
     },
     {
       "id": "incheon-2027-01-22",
