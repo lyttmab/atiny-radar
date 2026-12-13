@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 import requests
 from ai_parser import parse_notice, normalize
+from rule_parser import parse_rules
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
 JP='https://ateez-official.jp/contents/news/live'
@@ -114,9 +115,9 @@ def main():
     events.update({e['id']:e for e in seed['events']})
     statuses=[]
     ai_cache=set(old.get('ai_cache',[]))
-    ai_enabled=bool(os.environ.get('OPENAI_API_KEY','').strip())
+    ai_enabled=os.environ.get('ENABLE_PAID_AI')=='1' and bool(os.environ.get('OPENAI_API_KEY','').strip())
     ai_limit=min(30,max(0,int(os.environ.get('AI_MAX_PER_RUN','12'))))
-    attempts=parsed=failed=0
+    attempts=parsed=failed=rule_count=0
     for name,url,fn in [('日本官网 LIVE',JP,japan_news),('X 官方账号扫描','https://x.com/ATEEZofficial',scan_x)]:
         try:
             if fn is scan_x and not os.environ.get('X_BEARER_TOKEN','').strip():
@@ -146,12 +147,21 @@ def main():
                     except Exception as exc:
                         failed+=1
                         print('AI parse failed:',type(exc).__name__)
+                if raw:
+                    e=parse_rules(e,raw)
+                    rule_count+=1
+                    for eid in list(events):
+                        prior=events[eid]
+                        if eid!=e['id'] and prior.get('origin')=='x' and prior.get('canonical_post_id')==canonical and not prior.get('ai_parsed'):
+                            e['aliases']=sorted(set(e.get('aliases',[])+prior.get('aliases',[])+[eid]))
+                            del events[eid]
                 events[e['id']]=e
             statuses.append({'name':name,'url':url,'status':f'扫描成功 · {n} 条新增候选'})
         except Exception as e:
             print(name,type(e).__name__,str(e)[:120])
             statuses.append({'name':name,'url':url,'status':'扫描失败 · 保留历史数据'})
-    statuses.append({'name':'AI 公告解析','url':'https://platform.openai.com/','status':f'尝试 {attempts} 条 · 生成 {parsed} 条活动 · 失败 {failed} 条' if ai_enabled else '未配置 OpenAI API · 跳过'})
+    statuses.append({'name':'免费文字规则解析','url':'https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py','status':f'已处理 {rule_count} 条公告'})
+    statuses.append({'name':'AI 公告解析','url':'https://platform.openai.com/','status':f'尝试 {attempts} 条 · 生成 {parsed} 条活动 · 失败 {failed} 条' if ai_enabled else '默认关闭 · 无 OpenAI API 调用'})
     statuses.extend({'name':x['name'],'url':x['url'],'status':('X 扫描见上方状态' if os.environ.get('X_BEARER_TOKEN') else '待配置 X API') if x.get('handle') else '官方入口 · 人工复核'} for x in load('sources.json'))
     out={'updated':datetime.now(timezone.utc).isoformat(),'sources':statuses,'events':deduplicate(events.values()),'ai_cache':sorted(ai_cache)}
     (ROOT/'events.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
