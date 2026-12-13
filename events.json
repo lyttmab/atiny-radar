@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-13T09:46:30.592439+00:00",
+  "updated": "2026-12-13T10:39:06.791292+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
       "url": "https://ateez-official.jp/contents/news/live",
-      "status": "扫描成功 · 0 条新增候选"
+      "status": "扫描成功 · 2 条新增候选"
     },
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 13 条新增候选"
+      "status": "扫描成功 · 1 条新增候选"
     },
     {
       "name": "免费文字规则解析",
@@ -796,11 +796,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130965441644531741",
-        "x-2130981954078265521"
-      ]
+      "result": null
     },
     {
       "id": "x-2130954692398334096",
@@ -821,11 +817,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130954692398334096",
-        "x-2130981908163240197"
-      ]
+      "result": null
     },
     {
       "id": "x-2130964196389253301",
@@ -846,11 +838,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130964196389253301",
-        "x-2130981770023834086"
-      ]
+      "result": null
     },
     {
       "id": "x-2130950661479006412",
@@ -871,11 +859,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130950661479006412",
-        "x-2130956520842264607"
-      ]
+      "result": null
     },
     {
       "id": "x-2130952624644239828",
@@ -896,11 +880,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130952624644239828",
-        "x-2130956289757040859"
-      ]
+      "result": null
     },
     {
       "id": "x-2130953164417556611",
@@ -921,11 +901,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130953164417556611",
-        "x-2130956233624649906"
-      ]
+      "result": null
     },
     {
       "id": "x-2130951357201101285",
@@ -946,11 +922,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130951357201101285",
-        "x-2130956190515646855"
-      ]
+      "result": null
     },
     {
       "id": "x-2130905357861941251",
@@ -992,11 +964,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130558066496348590",
-        "x-2130560302337110247"
-      ]
+      "result": null
     },
     {
       "id": "x-2130550514807181791",
@@ -1017,11 +985,7 @@
       ],
       "rule_parsed": true,
       "start": null,
-      "result": null,
-      "aliases": [
-        "x-2130550514807181791",
-        "x-2130558599504257032"
-      ]
+      "result": null
     }
   ],
   "ai_cache": []
