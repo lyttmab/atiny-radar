@@ -4,6 +4,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 import requests
+from ai_parser import parse_notice, normalize
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parent
 JP='https://ateez-official.jp/contents/news/live'
@@ -49,18 +50,24 @@ def scan_x():
     rows=[]
     for offset in range(0,len(handles),5):
         query='('+' OR '.join('from:'+x for x in handles[offset:offset+5])+') (ATEEZ OR 에이티즈 OR エイティーズ) -is:reply'
-        params={'query':query,'max_results':25,'tweet.fields':'created_at,author_id,referenced_tweets','expansions':'author_id','user.fields':'username'}
+        params={'query':query,'max_results':25,'tweet.fields':'created_at,author_id,referenced_tweets,attachments,note_tweet','expansions':'author_id,attachments.media_keys,referenced_tweets.id,referenced_tweets.id.author_id','user.fields':'username','media.fields':'type,url,preview_image_url'}
         for _ in range(2):
             r=SESSION.get('https://api.x.com/2/tweets/search/recent',params=params,headers={'Authorization':'Bearer '+token},timeout=25)
             r.raise_for_status();p=r.json()
             users={u['id']:u['username'] for u in p.get('includes',{}).get('users',[])}
+            included={u['id']:u for u in p.get('includes',{}).get('tweets',[])}
+            media={m['media_key']:m for m in p.get('includes',{}).get('media',[])}
             for post in p.get('data',[]):
-                t=post['text'];handle=users.get(post.get('author_id'),'i/web')
-                if not re.search(r'concert|tour|ticket|presale|fan.?sign|fan.?call|video.?call|fan.?meeting|event|공연|콘서트|투어|예매|팬사인|팬싸|영상통화|응모|선예매|ライブ|公演|抽選|先行|特典|ファンミ',t,re.I): continue
-                url='https://x.com/'+handle+'/status/'+post['id']
-                e=make('x',url,'X 公告候选 · @'+handle,None,'@'+handle,typ=kind(t))
                 original=next((ref['id'] for ref in post.get('referenced_tweets',[]) if ref['type']=='retweeted'),post['id'])
-                e['id']='x-'+post['id'];e['canonical_post_id']=original
+                source=included.get(original,post)
+                t=source.get('note_tweet',{}).get('text') or source['text']
+                handle=users.get(source.get('author_id'),users.get(post.get('author_id'),'i/web'))
+                images=[media[k]['url'] for k in source.get('attachments',{}).get('media_keys',[]) if k in media and media[k].get('type')=='photo' and media[k].get('url')]
+                if not re.search(r'concert|tour|ticket|presale|fan.?sign|fan.?call|video.?call|fan.?meeting|event|공연|콘서트|투어|예매|팬사인|팬싸|영상통화|응모|선예매|ライブ|公演|抽選|先行|特典|ファンミ',t,re.I) and not images: continue
+                url='https://x.com/'+handle+'/status/'+original
+                e=make('x',url,'X 公告候选 · @'+handle,None,'@'+handle,typ=kind(t))
+                e['id']='x-'+original;e['canonical_post_id']=original
+                e['_raw']={'text':t,'images':images,'published':source.get('created_at')}
                 e['source_urls']=[url,'https://x.com/i/web/status/'+original]
                 rows.append(e)
             next_token=p.get('meta',{}).get('next_token')
@@ -70,7 +77,7 @@ def scan_x():
 def announcement_key(e):
     # Group only source-identical announcements; don't assume two stores on one date are the same.
     if e.get('origin')=='x':
-        return ('x',e.get('canonical_post_id') or e['id'])
+        return ('x',e.get('canonical_post_id') or e['id'],e.get('ai_slot'))
     if e.get('origin')=='jp-news':
         return ('jp-news',e.get('url'))
     return ('id',e['id'])
@@ -106,6 +113,10 @@ def main():
     events={e['id']:e for e in old['events'] if e.get('origin') not in ('biaslog','fancutcut') and not any(x in e.get('url','').lower() for x in ('getbiaslog.com','fancutcut.com'))}
     events.update({e['id']:e for e in seed['events']})
     statuses=[]
+    ai_cache=set(old.get('ai_cache',[]))
+    ai_enabled=bool(os.environ.get('OPENAI_API_KEY','').strip())
+    ai_limit=min(30,max(0,int(os.environ.get('AI_MAX_PER_RUN','12'))))
+    attempts=parsed=failed=0
     for name,url,fn in [('日本官网 LIVE',JP,japan_news),('X 官方账号扫描','https://x.com/ATEEZofficial',scan_x)]:
         try:
             if fn is scan_x and not os.environ.get('X_BEARER_TOKEN','').strip():
@@ -114,13 +125,35 @@ def main():
             rows=fn();n=0
             for e in rows:
                 if e['id'] not in events: n+=1
+                raw=e.pop('_raw',None)
+                canonical=e.get('canonical_post_id')
+                if raw and canonical in ai_cache:
+                    continue
+                if raw and ai_enabled and attempts<ai_limit:
+                    attempts+=1
+                    try:
+                        result=normalize(e,parse_notice(raw))
+                        # Replace unparsed copies only after successful structured parsing.
+                        for eid in list(events):
+                            prior=events[eid]
+                            if prior.get('origin')=='x' and prior.get('canonical_post_id')==canonical and not prior.get('ai_parsed'):
+                                del events[eid]
+                        for row in result:
+                            events[row['id']]=row
+                        ai_cache.add(canonical)
+                        parsed+=len(result)
+                        continue
+                    except Exception as exc:
+                        failed+=1
+                        print('AI parse failed:',type(exc).__name__)
                 events[e['id']]=e
             statuses.append({'name':name,'url':url,'status':f'扫描成功 · {n} 条新增候选'})
         except Exception as e:
             print(name,type(e).__name__,str(e)[:120])
             statuses.append({'name':name,'url':url,'status':'扫描失败 · 保留历史数据'})
+    statuses.append({'name':'AI 公告解析','url':'https://platform.openai.com/','status':f'尝试 {attempts} 条 · 生成 {parsed} 条活动 · 失败 {failed} 条' if ai_enabled else '未配置 OpenAI API · 跳过'})
     statuses.extend({'name':x['name'],'url':x['url'],'status':('X 扫描见上方状态' if os.environ.get('X_BEARER_TOKEN') else '待配置 X API') if x.get('handle') else '官方入口 · 人工复核'} for x in load('sources.json'))
-    out={'updated':datetime.now(timezone.utc).isoformat(),'sources':statuses,'events':deduplicate(events.values())}
+    out={'updated':datetime.now(timezone.utc).isoformat(),'sources':statuses,'events':deduplicate(events.values()),'ai_cache':sorted(ai_cache)}
     (ROOT/'events.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (ROOT/'events.js').write_text('window.RADAR_DATA='+json.dumps(out,ensure_ascii=False).replace('</','<\\/')+';\n',encoding='utf-8')
     print(statuses)
