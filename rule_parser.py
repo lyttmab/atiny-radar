@@ -10,7 +10,7 @@ DEADLINE = r'报名截止|應募截止|应募截止|招募截止|응모\s*마감
 RESULT = r'中选名单公布|中签公布|中選名單公布|당첨자\s*발표|당첨\s*발표|当選発表|当落発表|winner\s*announcement|results?\s*announcement'
 OPEN = r'开票时间|開票時間|预售开始|예매\s*오픈|티켓\s*오픈|선예매\s*오픈|販売開始|受付開始|ticket\s*sale\s*starts?|presale\s*starts?'
 MEMBERS = {'Hongjoong':r'Hongjoong|홍중|ホンジュン','Seonghwa':r'Seonghwa|성화|ソンファ','Yunho':r'Yunho|윤호|ユンホ','Yeosang':r'Yeosang|여상|ヨサン','San':r'\bSan\b|(?<![가-힣])산(?![가-힣])|サン','Mingi':r'Mingi|민기|ミンギ','Wooyoung':r'Wooyoung|우영|ウヨン','Jongho':r'Jongho|종호|ジョンホ'}
-KINDS=[('special','特殊互动活动',r'one\s*day\s*class|포토카드\s*꾸미기|폴라로이드|인생네컷|1\s*:\s*1\s*photo'),('unit','双人视频签售',r'unit\s*(?:video|call)|유닛\s*영상통화'),('call','视频签售',r'视频通话|視頻通話|线上视频签名|線上視訊|video\s*(?:call|fansign)|fancall|영상통화|ヨントン|オンライン\s*サイン'),('meet','线下签售',r'fansign|fan\s*sign|팬사인회|팬싸|サイン会'),('ticket','开票 / 预售',r'presale|선예매|티켓\s*오픈|예매|チケット|先行受付'),('concert','演唱会 / 巡演',r'concert|world\s*tour|콘서트|월드\s*투어|公演|ライブ'),('official','粉丝活动',r'fan\s*meeting|팬미팅|ファンミーティング')]
+KINDS=[('special','特殊互动活动',r'one\s*day\s*class|포토카드\s*꾸미기|인생네컷|1\s*:\s*1\s*photo'),('unit','双人视频签售',r'unit\s*(?:video|call)|유닛\s*영상통화'),('call','视频签售',r'视频通话|視頻通話|线上视频签名|線上視訊|video\s*(?:call|fansign)|fancall|영상통화|ヨントン|オンライン\s*サイン'),('meet','线下签售',r'fansign|fan\s*sign|팬사인회|팬싸|サイン会'),('ticket','开票 / 预售',r'presale|선예매|티켓\s*오픈|예매|チケット|先行受付'),('concert','演唱会 / 巡演',r'concert|world\s*tour|콘서트|월드\s*투어|公演|ライブ'),('official','粉丝活动',r'fan\s*meeting|팬미팅|ファンミーティング')]
 def extract(text,label):
     pattern=r'(?:'+label+r')\s*[:：]?\s*'+DATE
     matches=list(re.finditer(pattern,text,re.I))
@@ -38,6 +38,27 @@ def extract(text,label):
     if len(days)!=1: return None,None
     return next(iter(days)),next(iter(stamps)) if len(stamps)==1 else None
 
+def short_deadline(text, published):
+    """An explicit closing marker plus date/time and KST, with publication context."""
+    try:
+        from datetime import timedelta, timezone
+        local=datetime.fromisoformat(published.replace('Z','+00:00')).astimezone(timezone(timedelta(hours=9)))
+    except (ValueError, TypeError, AttributeError): return None
+    pattern=r'(?:📆|📅|🗓️?|응모\s*마감|応募締切|application\s*deadline)\s*[:：]?\s*[~〜～]\s*(\d{1,2})[./](\d{1,2})\s+(?:(AM|PM|오전|오후)\s*)?(\d{1,2}):(\d{2})\s*\(?KST\)?'
+    found=set()
+    for m in re.finditer(pattern,text,re.I):
+        month,day,h,minute=int(m[1]),int(m[2]),int(m[4]),int(m[5])
+        if m[3]:
+            if not 1<=h<=12: continue
+            h=h%12+(12 if m[3].upper() in ('PM','오후') else 0)
+        if h>23 or minute>59: continue
+        for year in (local.year,local.year+1):
+            try: d=date(year,month,day)
+            except ValueError: continue
+            if 0<=(d-local.date()).days<=90:
+                found.add(f'{d.isoformat()}T{h:02d}:{minute:02d}:00+09:00')
+    return next(iter(found)) if len(found)==1 else None
+
 def parse_rules(parent,raw):
     text=unicodedata.normalize('NFKC',raw.get('text',''))
     text=re.sub(r'https?://\S+','',text)
@@ -53,6 +74,9 @@ def parse_rules(parent,raw):
     cancelled=re.search(r'cancel(?:led|lation)|postponed|취소|연기|中止|延期',text,re.I)
     day,start=extract(text,OPEN if e.get('type')=='ticket' else EVENT)
     dd,deadline=extract(text,DEADLINE)
+    if not dd and matched and e.get('type') in ('meet','call','unit','special') and re.search(r'event\s*open|응모|신청|fansign|fan\s*sign|팬사인|영상통화|video\s*call',text,re.I):
+        deadline=short_deadline(text,raw.get('published'))
+        if deadline: dd=deadline[:10]
     rd,result=extract(text,RESULT)
     if cancelled:
         day=start=dd=deadline=rd=result=None
