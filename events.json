@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:14:41.504323+00:00",
+  "updated": "2026-12-16T15:18:48.030523+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -14,7 +14,7 @@
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 26 条公告"
+      "status": "已处理 27 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -1045,6 +1045,71 @@
       "source_urls": [
         "https://x.com/ATEEZofficialjp/status/2132672102637699133",
         "https://x.com/i/web/status/2132672102637699133"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133201961734541428",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2133201961734541428",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133201961734541428",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2133201961734541428",
+        "https://x.com/i/web/status/2133201961734541428"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133162732765499897",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "special",
+      "date": null,
+      "deadline": null,
+      "members": [
+        "Wooyoung"
+      ],
+      "url": "https://x.com/ATEEZofficial/status/2133162732765499897",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133162732765499897",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2133162732765499897",
+        "https://x.com/i/web/status/2133162732765499897"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133019281918931317",
+      "title": "特殊互动活动 · @fromm_store",
+      "store": "@fromm_store",
+      "type": "special",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/fromm_store/status/2133019281918931317",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133019281918931317",
+      "source_urls": [
+        "https://x.com/fromm_store/status/2133019281918931317",
+        "https://x.com/i/web/status/2133019281918931317"
       ],
       "rule_parsed": true,
       "start": null,
