@@ -347,6 +347,22 @@
       ],
       "notes": "韩国时间；开票日期，不是演出日期。",
       "verified": true
+    },
+    {
+      "id": "fromm-20261218-hood-call",
+      "title": "1:1 视频签售 · 후드볼콕 特典",
+      "store": "fromm store",
+      "type": "call",
+      "date": null,
+      "deadline": "2026-12-18T11:59:00+09:00",
+      "members": "unknown",
+      "url": "https://bit.ly/4fEMPkJ",
+      "notes": "官方转发公告的公开镜像显示：随机小卡、抽选签名拍立得及额外3分钟视频通话。实际签售日期尚未核实；以报名页面为准。",
+      "verified": false,
+      "source_urls": [
+        "https://x.com/fromm_store",
+        "https://teapawt.net/ATEEZofficial/reposts"
+      ]
     }
   ]
 }
