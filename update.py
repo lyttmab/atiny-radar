@@ -48,33 +48,74 @@ def scan_x():
     token=os.environ.get('X_BEARER_TOKEN','').strip()
     if not token: raise ValueError('X API not configured')
     handles=[x['handle'] for x in load('sources.json') if x.get('handle')]
-    rows=[]
-    for offset in range(0,len(handles),5):
-        query='('+' OR '.join('from:'+x for x in handles[offset:offset+5])+') (ATEEZ OR 에이티즈 OR エイティーズ) -is:reply'
-        params={'query':query,'max_results':25,'tweet.fields':'created_at,author_id,referenced_tweets,attachments,note_tweet','expansions':'author_id,attachments.media_keys,referenced_tweets.id,referenced_tweets.id.author_id','user.fields':'username','media.fields':'type,url,preview_image_url'}
-        for _ in range(2):
-            r=SESSION.get('https://api.x.com/2/tweets/search/recent',params=params,headers={'Authorization':'Bearer '+token},timeout=25)
-            r.raise_for_status();p=r.json()
-            users={u['id']:u['username'] for u in p.get('includes',{}).get('users',[])}
-            included={u['id']:u for u in p.get('includes',{}).get('tweets',[])}
-            media={m['media_key']:m for m in p.get('includes',{}).get('media',[])}
-            for post in p.get('data',[]):
-                original=next((ref['id'] for ref in post.get('referenced_tweets',[]) if ref['type']=='retweeted'),post['id'])
-                source=included.get(original,post)
-                t=source.get('note_tweet',{}).get('text') or source['text']
-                handle=users.get(source.get('author_id'),users.get(post.get('author_id'),'i/web'))
-                images=[media[k]['url'] for k in source.get('attachments',{}).get('media_keys',[]) if k in media and media[k].get('type')=='photo' and media[k].get('url')]
-                if not re.search(r'concert|tour|ticket|presale|fan.?sign|fan.?call|video.?call|fan.?meeting|event|공연|콘서트|투어|예매|팬사인|팬싸|영상통화|응모|선예매|ライブ|公演|抽選|先行|特典|ファンミ',t,re.I) and not images: continue
-                url='https://x.com/'+handle+'/status/'+original
-                e=make('x',url,'X 公告候选 · @'+handle,None,'@'+handle,typ=kind(t))
-                e['id']='x-'+original;e['canonical_post_id']=original
-                e['_raw']={'text':t,'images':images,'published':source.get('created_at')}
-                e['source_urls']=[url,'https://x.com/i/web/status/'+original]
-                rows.append(e)
-            next_token=p.get('meta',{}).get('next_token')
-            if not next_token: break
-            params['next_token']=next_token
-    return rows
+    official={'ateezofficial','ateezofficialjp'}
+    priority=[h for h in handles if h.lower() in official|{'fromm_store'}]
+    rest=[h for h in handles if h not in priority]
+    groups=[([h],True) for h in priority]+[(rest[i:i+5],False) for i in range(0,len(rest),5)]
+    rows=[]; warnings=[]
+    activity=r'concert|tour|ticket|presale|fan.?sign|fan.?call|video.?call|fan.?meeting|event\s*(?:open|closing)|공연|콘서트|투어|예매|팬사인|팬싸|영상\s*통화|응모|선예매|ライブ|公演|抽選|先行|ファンミ|ヨントン|签售|簽售|报名|報名'
+    artist=r'ATEEZ|에이티즈|エイティーズ|艾蒂兹'
+    for group,wide in groups:
+        query='('+' OR '.join('from:'+h for h in group)+')'
+        if not wide: query+=' (ATEEZ OR 에이티즈 OR エイティーズ)'
+        query+=' -is:reply'
+        params={'query':query,'max_results':25,'tweet.fields':'created_at,author_id,referenced_tweets,attachments,note_tweet,entities','expansions':'author_id,referenced_tweets.id,referenced_tweets.id.author_id','user.fields':'username'}
+        try:
+            for page in range(2):
+                r=SESSION.get('https://api.x.com/2/tweets/search/recent',params=params,headers={'Authorization':'Bearer '+token},timeout=25)
+                r.raise_for_status();p=r.json()
+                users={u['id']:u['username'] for u in p.get('includes',{}).get('users',[])}
+                included={u['id']:u for u in p.get('includes',{}).get('tweets',[])}
+                for post in p.get('data',[]):
+                    actor=users.get(post.get('author_id'),'')
+                    repost=next((ref['id'] for ref in post.get('referenced_tweets',[]) if ref['type']=='retweeted'),None)
+                    quote=next((ref['id'] for ref in post.get('referenced_tweets',[]) if ref['type']=='quoted'),None)
+                    original=repost or post['id']
+                    source=included.get(original,post)
+                    t=source.get('note_tweet',{}).get('text') or source['text']
+                    if quote and quote in included:
+                        q=included[quote]
+                        t+='\n'+(q.get('note_tweet',{}).get('text') or q['text'])
+                    is_official=actor.lower() in official or (wide and group[0].lower() in official)
+                    # First retrieve without keywords, then filter locally. Keep every official repost.
+                    if wide and not is_official and not re.search(artist,t,re.I): continue
+                    if not (is_official and repost) and not re.search(activity,t,re.I): continue
+                    handle=users.get(source.get('author_id')) if original==source['id'] else None
+                    handle=handle or 'i/web'
+                    url='https://x.com/'+handle+'/status/'+original
+                    e=make('x',url,'X 公告候选 · @'+handle,None,'@'+handle,typ=kind(t))
+                    e['id']='x-'+original;e['canonical_post_id']=original
+                    e['_raw']={'text':t,'published':source.get('created_at') if original==source['id'] else None}
+                    e['source_urls']=list(dict.fromkeys([url,'https://x.com/'+(actor or 'i/web')+'/status/'+post['id']]))
+                    e['published']=source.get('created_at') if original==source['id'] else post.get('created_at')
+                    entities=(source.get('entities') or {}).get('urls',[])+(source.get('note_tweet',{}).get('entities') or {}).get('urls',[])
+                    e['application_urls']=sorted(set([u['expanded_url'] for u in entities if u.get('expanded_url')]+re.findall(r'https?://(?:bit\.ly|abit\.ly|url\.kr)/[A-Za-z0-9]+',t)))
+                    if repost and original not in included:
+                        e['notes']='官方转发已捕获；X 未返回原始正文，需人工核对。'
+                    rows.append(e)
+                next_token=p.get('meta',{}).get('next_token')
+                if not next_token: break
+                params['next_token']=next_token
+            else:
+                warnings.append('/'.join(group)+' 达到分页上限')
+        except requests.RequestException:
+            warnings.append('/'.join(group)+' 查询失败')
+    if len(warnings)==len(groups) and not rows and all('查询失败' in w for w in warnings):
+        raise RuntimeError('All X queries failed')
+    scan_x.warnings=warnings
+    # Prefer full original text if both direct post and repost are returned.
+    unique={}
+    for e in rows:
+        key=e['canonical_post_id']
+        if key not in unique:
+            unique[key]=e;continue
+        prev=unique[key]
+        if (bool(e['_raw'].get('published')),len(e['_raw']['text']))>(bool(prev['_raw'].get('published')),len(prev['_raw']['text'])):
+            e,prev=prev,e
+        prev['source_urls']=sorted(set(prev['source_urls']+e['source_urls']))
+        prev['application_urls']=sorted(set(prev['application_urls']+e['application_urls']))
+        unique[key]=prev
+    return list(unique.values())
 def announcement_key(e):
     # Group only source-identical announcements; don't assume two stores on one date are the same.
     if e.get('origin')=='x':
@@ -185,7 +226,8 @@ def main():
                             e['aliases']=sorted(set(e.get('aliases',[])+prior.get('aliases',[])+[eid]))
                             del events[eid]
                 events[e['id']]=e
-            statuses.append({'name':name,'url':url,'status':f'扫描成功 · {n} 条新增候选'})
+            warnings=getattr(scan_x,'warnings',[]) if fn is scan_x else []
+            statuses.append({'name':name,'url':url,'status':f'扫描成功 · {n} 条新增候选'+(' · '+ '；'.join(warnings) if warnings else '')})
         except Exception as e:
             print(name,type(e).__name__,str(e)[:120])
             statuses.append({'name':name,'url':url,'status':'扫描失败 · 保留历史数据'})
