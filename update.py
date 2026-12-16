@@ -159,6 +159,21 @@ def merge_known_notices(rows):
         a['source_urls']=sorted(set(a.get('source_urls',[])+b.get('source_urls',[])+[b['url']]))
         a['aliases']=sorted(set(a.get('aliases',[])+b.get('aliases',[])+[duplicate]))
         a['url']=b['url']
+    # Match a manually checked application link to the identical Fromm notice.
+    # Do not merge by day or shop alone: distinct rounds may share those fields.
+    for a in list(rows.values()):
+        if a.get('origin') in ('x','jp-news') or a.get('store','').lower()!='fromm store': continue
+        link=a.get('url','').rstrip('/')
+        if not link.startswith('https://bit.ly/'): continue
+        for eid,b in list(rows.items()):
+            if b.get('origin')!='x' or b.get('store','').lower()!='@fromm_store' or b.get('type')!='call': continue
+            if link not in [u.rstrip('/') for u in b.get('application_urls',[])]: continue
+            if any(a.get(k) and b.get(k) and a[k]!=b[k] for k in ('date','start','deadline')): continue
+            for k in ('date','start','deadline','result'):
+                if not a.get(k) and b.get(k): a[k]=b[k]
+            a['source_urls']=sorted(set(a.get('source_urls',[])+b.get('source_urls',[])+[b['url']]))
+            a['aliases']=sorted(set(a.get('aliases',[])+b.get('aliases',[])+[eid]))
+            del rows[eid]
     # A Japanese listing that points to an existing event is a source, not another event.
     def canonical_url(url):
         p=urlparse(url or '')
