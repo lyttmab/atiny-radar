@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:43:17.707905+00:00",
+  "updated": "2026-12-16T00:14:41.504323+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 1 条新增候选"
+      "status": "扫描成功 · 4 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 27 条公告"
+      "status": "已处理 26 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -982,6 +982,69 @@
       "source_urls": [
         "https://x.com/hellolivetv/status/2130550514807181791",
         "https://x.com/i/web/status/2130550514807181791"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2132762600035287435",
+      "title": "视频签售 · @applemusic_m",
+      "store": "@applemusic_m",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/applemusic_m/status/2132762600035287435",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2132762600035287435",
+      "source_urls": [
+        "https://x.com/applemusic_m/status/2132762600035287435",
+        "https://x.com/i/web/status/2132762600035287435"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2132672000523153830",
+      "title": "演唱会 / 巡演 · @wowow_mj",
+      "store": "@wowow_mj",
+      "type": "concert",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/wowow_mj/status/2132672000523153830",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2132672000523153830",
+      "source_urls": [
+        "https://x.com/wowow_mj/status/2132672000523153830",
+        "https://x.com/i/web/status/2132672000523153830"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2132672102637699133",
+      "title": "开票 / 预售 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2132672102637699133",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2132672102637699133",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2132672102637699133",
+        "https://x.com/i/web/status/2132672102637699133"
       ],
       "rule_parsed": true,
       "start": null,
