@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:12:59.899746+00:00",
+  "updated": "2026-12-17T10:54:55.786102+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 3 条新增候选"
+      "status": "扫描成功 · 2 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 34 条公告"
+      "status": "已处理 23 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -199,14 +199,7 @@
       "members": "all",
       "url": "https://bit.ly/49GfLW6",
       "notes": "活动日期尚未核实。",
-      "verified": true,
-      "source_urls": [
-        "https://x.com/ATEEZofficial/status/2130906477779136702",
-        "https://x.com/fromm_store/status/2130905357861941251"
-      ],
-      "aliases": [
-        "x-2130905357861941251"
-      ]
+      "verified": true
     },
     {
       "id": "zero-jp-2027-02-02",
@@ -654,7 +647,6 @@
       "notes": "GOLDEN HOUR : Part.6；12月15日通过 KMStation Mall App 公布中选名单，具体时间以官方为准。来源为 ATEEZ 官方转发的 KMS 招募公告镜像；请通过官方账号或 App 复核。",
       "verified": false,
       "source_urls": [
-        "https://x.com/ATEEZofficial/status/2130854299865698630",
         "https://x.com/KMStation/status/2130849614475706606",
         "https://x.com/i/web/status/2130849614475706606"
       ],
@@ -1605,6 +1597,31 @@
       "published": "2026-12-10T09:09:25.000Z",
       "application_urls": [
         "https://www.cdjapan.co.jp/products?term.prodkey=UMCK-7342,UMCK-7343,UMCK-7344,UMCK-5818&utm_source=SNS&utm_medium=Twitter&utm_campaign=ATEEZ_AIMFORMORE_261208"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133502472299720771",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2133502472299720771",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133502472299720771",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2133502472299720771",
+        "https://x.com/ATEEZofficialjp/status/2133504438119850192"
+      ],
+      "published": "2026-12-17T10:00:02.000Z",
+      "application_urls": [
+        "https://youtu.be/ycXOH2b32sQ"
       ],
       "rule_parsed": true,
       "start": null,
