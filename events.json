@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:31:05.416628+00:00",
+  "updated": "2026-12-18T10:28:49.548580+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 1 条新增候选"
+      "status": "扫描成功 · 4 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 19 条公告"
+      "status": "已处理 20 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -1622,6 +1622,88 @@
       "published": "2026-12-17T10:00:02.000Z",
       "application_urls": [
         "https://youtu.be/ycXOH2b32sQ"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133804727892595050",
+      "title": "X 公告候选 · @Makestarcorp",
+      "store": "@Makestarcorp",
+      "type": "special",
+      "date": "2026-12-24",
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/Makestarcorp/status/2133804727892595050",
+      "notes": "免费规则解析 · 待核实。具体时间或时区待确认。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133804727892595050",
+      "source_urls": [
+        "https://x.com/Makestarcorp/status/2133804727892595050",
+        "https://x.com/ATEEZofficial/status/2133841215896625159"
+      ],
+      "published": "2026-12-18T06:01:05.000Z",
+      "application_urls": [
+        "https://bit.ly/4ATmzMf",
+        "https://x.com/Makestarcorp/status/2133804727892595050/photo/1",
+        "https://x.com/Makestarcorp/status/2133804727892595050/photo/2",
+        "https://x.com/Makestarcorp/status/2133804727892595050/photo/3"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133804455455817761",
+      "title": "X 公告候选 · @Makestarcorp",
+      "store": "@Makestarcorp",
+      "type": "meet",
+      "date": null,
+      "deadline": null,
+      "members": "all",
+      "url": "https://x.com/Makestarcorp/status/2133804455455817761",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133804455455817761",
+      "source_urls": [
+        "https://x.com/Makestarcorp/status/2133804455455817761",
+        "https://x.com/ATEEZofficial/status/2133840716464046470"
+      ],
+      "published": "2026-12-18T06:00:01.000Z",
+      "application_urls": [
+        "https://bit.ly/4jTuYt3",
+        "https://x.com/Makestarcorp/status/2133804455455817761/photo/1",
+        "https://x.com/Makestarcorp/status/2133804455455817761/photo/2",
+        "https://x.com/Makestarcorp/status/2133804455455817761/photo/3"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2133728954590892111",
+      "title": "视频签售 · @fromm_store",
+      "store": "@fromm_store",
+      "type": "call",
+      "date": null,
+      "deadline": "2026-12-18T11:59:00+09:00",
+      "members": "unknown",
+      "url": "https://x.com/fromm_store/status/2133728954590892111",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2133728954590892111",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2133739886859731275",
+        "https://x.com/fromm_store/status/2133728954590892111"
+      ],
+      "published": "2026-12-18T01:00:00.000Z",
+      "application_urls": [
+        "https://twitter.com/fromm_store/status/2133019281918931317",
+        "https://x.com/fromm_store/status/2133728954590892111/photo/1"
       ],
       "rule_parsed": true,
       "start": null,
