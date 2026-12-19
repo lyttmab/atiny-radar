@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:58:29.608659+00:00",
+  "updated": "2026-12-19T19:47:05.938540+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 1 条新增候选"
+      "status": "扫描成功 · 4 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 16 条公告"
+      "status": "已处理 19 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -1731,6 +1731,87 @@
         "http://tinyurl.com/mryf84as",
         "https://x.com/LINEFRIENDSinfo/status/2133880455061471588/photo/1",
         "https://x.com/LINEFRIENDSinfo/status/2133880455061471588/photo/2"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134302736741261498",
+      "title": "X 公告候选 · @Makestarcorp",
+      "store": "@Makestarcorp",
+      "type": "meet",
+      "date": null,
+      "deadline": null,
+      "members": "all",
+      "url": "https://x.com/Makestarcorp/status/2134302736741261498",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134302736741261498",
+      "source_urls": [
+        "https://x.com/Makestarcorp/status/2134302736741261498",
+        "https://x.com/ATEEZofficial/status/2134305905198157902"
+      ],
+      "published": "2026-12-19T15:00:00.000Z",
+      "application_urls": [
+        "http://bit.ly/4jTuYt3",
+        "https://twitter.com/makestarcorp/status/2133804455455817761",
+        "https://x.com/Makestarcorp/status/2134302736741261498/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134302737298784280",
+      "title": "X 公告候选 · @MAKESTAR_GLOBAL",
+      "store": "@MAKESTAR_GLOBAL",
+      "type": "special",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/MAKESTAR_GLOBAL/status/2134302737298784280",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134302737298784280",
+      "source_urls": [
+        "https://x.com/MAKESTAR_GLOBAL/status/2134302737298784280",
+        "https://x.com/ATEEZofficial/status/2134304081619685509"
+      ],
+      "published": "2026-12-19T15:00:00.000Z",
+      "application_urls": [
+        "https://bit.ly/4ATmzMf",
+        "https://twitter.com/MAKESTAR_GLOBAL/status/2133804727183790528",
+        "https://x.com/MAKESTAR_GLOBAL/status/2134302737298784280/photo/1",
+        "https://x.com/MAKESTAR_GLOBAL/status/2134302737298784280/photo/2",
+        "https://x.com/MAKESTAR_GLOBAL/status/2134302737298784280/photo/3"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134227248123195780",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2134227248123195780",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134227248123195780",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2134227248123195780",
+        "https://x.com/ATEEZofficialjp/status/2134227330952540614"
+      ],
+      "published": "2026-12-19T10:00:02.000Z",
+      "application_urls": [
+        "https://youtu.be/RHqX2YK_Yx8"
       ],
       "rule_parsed": true,
       "start": null,
