@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:47:05.938540+00:00",
+  "updated": "2026-12-20T10:02:50.404552+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,7 +9,7 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 4 条新增候选"
+      "status": "扫描成功 · 2 条新增候选"
     },
     {
       "name": "免费文字规则解析",
@@ -1812,6 +1812,32 @@
       "published": "2026-12-19T10:00:02.000Z",
       "application_urls": [
         "https://youtu.be/RHqX2YK_Yx8"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134484069253865661",
+      "title": "X 公告候选 · @UM_STORE_JP",
+      "store": "@UM_STORE_JP",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/UM_STORE_JP/status/2134484069253865661",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134484069253865661",
+      "source_urls": [
+        "https://x.com/UM_STORE_JP/status/2134484069253865661",
+        "https://x.com/ATEEZofficialjp/status/2134489679420682296"
+      ],
+      "published": "2026-12-20T03:00:33.000Z",
+      "application_urls": [
+        "https://ateez-official.jp/contents/1131925",
+        "https://x.com/UM_STORE_JP/status/2134484069253865661/photo/1"
       ],
       "rule_parsed": true,
       "start": null,
