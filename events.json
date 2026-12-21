@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:57:56.999628+00:00",
+  "updated": "2026-12-21T11:43:10.115574+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 1 条新增候选"
+      "status": "扫描成功 · 6 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 19 条公告"
+      "status": "已处理 23 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -1838,6 +1838,137 @@
       "application_urls": [
         "https://ateez-official.jp/contents/1131925",
         "https://x.com/UM_STORE_JP/status/2134484069253865661/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134876956894396686",
+      "title": "X 公告候选 · @soundwave_korea",
+      "store": "@soundwave_korea",
+      "type": "unit",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/soundwave_korea/status/2134876956894396686",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134876956894396686",
+      "source_urls": [
+        "https://x.com/soundwave_korea/status/2134876956894396686",
+        "https://x.com/ATEEZofficial/status/2134880303353307549"
+      ],
+      "published": "2026-12-21T05:01:45.000Z",
+      "application_urls": [
+        "https://bit.ly/4k2EDwb",
+        "https://x.com/soundwave_korea/status/2134876956894396686/photo/1",
+        "https://x.com/soundwave_korea/status/2134876956894396686/photo/2",
+        "https://x.com/soundwave_korea/status/2134876956894396686/photo/3"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134944858678948054",
+      "title": "X 公告候选 · @UM_STORE_JP",
+      "store": "@UM_STORE_JP",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/UM_STORE_JP/status/2134944858678948054",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134944858678948054",
+      "source_urls": [
+        "https://x.com/UM_STORE_JP/status/2134944858678948054",
+        "https://x.com/ATEEZofficialjp/status/2134953954308170114"
+      ],
+      "published": "2026-12-21T09:31:34.000Z",
+      "application_urls": [
+        "https://ateez-official.jp/contents/1131925",
+        "https://x.com/UM_STORE_JP/status/2134944858678948054/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134952033161498999",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2134952033161498999",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134952033161498999",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2134952033161498999",
+        "https://x.com/ATEEZofficialjp/status/2134952137511858626"
+      ],
+      "published": "2026-12-21T10:00:04.000Z",
+      "application_urls": [
+        "https://youtu.be/5NLhG-nexiw"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134891739471298850",
+      "title": "开票 / 预售 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2134891739471298850",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134891739471298850",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2134891739471298850"
+      ],
+      "published": "2026-12-21T06:00:29.000Z",
+      "application_urls": [
+        "https://ateez-official.jp/contents/1135828",
+        "https://twitter.com/i/status/2130860068425900417"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2134846387548553563",
+      "title": "X 公告候选 · @UM_STORE_JP",
+      "store": "@UM_STORE_JP",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/UM_STORE_JP/status/2134846387548553563",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2134846387548553563",
+      "source_urls": [
+        "https://x.com/UM_STORE_JP/status/2134846387548553563",
+        "https://x.com/ATEEZofficialjp/status/2134852448443593054"
+      ],
+      "published": "2026-12-21T03:00:16.000Z",
+      "application_urls": [
+        "https://ateez-official.jp/contents/1131925",
+        "https://store.universal-music.co.jp/collections/ateez?tab=products&filter.p.tag=hashtag:%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E3%80%81%E3%81%8A%E8%A6%8B%E9%80%81%E3%82%8A%E4%BC%9A%E6%8A%BD%E9%81%B8%E5%AF%BE%E8%B1%A1&sci_campaign=135&utm_source=twitter&utm_medium=social&utm_campaign=umsh_ateez",
+        "https://x.com/UM_STORE_JP/status/2134846387548553563/photo/1"
       ],
       "rule_parsed": true,
       "start": null,
