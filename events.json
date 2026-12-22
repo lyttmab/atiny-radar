@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:58:30.307737+00:00",
+  "updated": "2026-12-22T11:25:21.331514+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 1 条新增候选"
+      "status": "扫描成功 · 7 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 22 条公告"
+      "status": "已处理 23 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -1969,6 +1969,167 @@
         "https://ateez-official.jp/contents/1131925",
         "https://store.universal-music.co.jp/collections/ateez?tab=products&filter.p.tag=hashtag:%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E3%80%81%E3%81%8A%E8%A6%8B%E9%80%81%E3%82%8A%E4%BC%9A%E6%8A%BD%E9%81%B8%E5%AF%BE%E8%B1%A1&sci_campaign=135&utm_source=twitter&utm_medium=social&utm_campaign=umsh_ateez",
         "https://x.com/UM_STORE_JP/status/2134846387548553563/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135276655010542025",
+      "title": "X 公告候选 · @melon",
+      "store": "@melon",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/melon/status/2135276655010542025",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135276655010542025",
+      "source_urls": [
+        "https://x.com/melon/status/2135276655010542025",
+        "https://x.com/ATEEZofficial/status/2135306189567402384"
+      ],
+      "published": "2026-12-22T07:30:00.000Z",
+      "application_urls": [
+        "https://kko.to/2026ATEEZ",
+        "https://x.com/melon/status/2135276655010542025/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135269107142373853",
+      "title": "X 公告候选 · @melon",
+      "store": "@melon",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/melon/status/2135269107142373853",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135269107142373853",
+      "source_urls": [
+        "https://x.com/melon/status/2135269107142373853",
+        "https://x.com/ATEEZofficial/status/2135306180528631955"
+      ],
+      "published": "2026-12-22T07:00:01.000Z",
+      "application_urls": [
+        "https://kko.to/VscjoXzHr4",
+        "https://x.com/melon/status/2135269107142373853/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135261554803364348",
+      "title": "X 公告候选 · @melon",
+      "store": "@melon",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/melon/status/2135261554803364348",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135261554803364348",
+      "source_urls": [
+        "https://x.com/melon/status/2135261554803364348",
+        "https://x.com/ATEEZofficial/status/2135306171863191898"
+      ],
+      "published": "2026-12-22T06:30:00.000Z",
+      "application_urls": [
+        "https://kko.to/tnFvsVUSlM",
+        "https://x.com/melon/status/2135261554803364348/photo/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135254010802413955",
+      "title": "X 公告候选 · @melon",
+      "store": "@melon",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/melon/status/2135254010802413955",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135254010802413955",
+      "source_urls": [
+        "https://x.com/melon/status/2135254010802413955",
+        "https://x.com/ATEEZofficial/status/2135306161809403921"
+      ],
+      "published": "2026-12-22T06:00:01.000Z",
+      "application_urls": [
+        "https://kko.to/2026ATEEZ",
+        "https://x.com/melon/status/2135254010802413955/video/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135201158725877786",
+      "title": "X 公告候选 · @HIGHER_twt",
+      "store": "@HIGHER_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/HIGHER_twt/status/2135201158725877786",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135201158725877786",
+      "source_urls": [
+        "https://x.com/HIGHER_twt/status/2135201158725877786",
+        "https://x.com/ATEEZofficial/status/2135204627469750403"
+      ],
+      "published": "2026-12-22T02:30:01.000Z",
+      "application_urls": [
+        "https://higher.fan/app/lounge",
+        "https://higher.market/surl/P/268",
+        "https://x.com/HIGHER_twt/status/2135201158725877786/photo/1",
+        "https://x.com/HIGHER_twt/status/2135201158725877786/photo/2"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135201158041854414",
+      "title": "X 公告候选 · @HIGHER_twt",
+      "store": "@HIGHER_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/HIGHER_twt/status/2135201158041854414",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135201158041854414",
+      "source_urls": [
+        "https://x.com/HIGHER_twt/status/2135201158041854414",
+        "https://x.com/ATEEZofficial/status/2135204611011338651"
+      ],
+      "published": "2026-12-22T02:30:00.000Z",
+      "application_urls": [
+        "https://higher.fan/app/lounge",
+        "https://higher.market/surl/P/267",
+        "https://x.com/HIGHER_twt/status/2135201158041854414/photo/1",
+        "https://x.com/HIGHER_twt/status/2135201158041854414/photo/2",
+        "https://x.com/HIGHER_twt/status/2135201158041854414/photo/3"
       ],
       "rule_parsed": true,
       "start": null,
