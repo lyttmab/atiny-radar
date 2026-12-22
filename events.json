@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:25:21.331514+00:00",
+  "updated": "2026-12-22T21:24:56.705106+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,7 +9,7 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 7 条新增候选"
+      "status": "扫描成功 · 2 条新增候选"
     },
     {
       "name": "免费文字规则解析",
@@ -2130,6 +2130,32 @@
         "https://x.com/HIGHER_twt/status/2135201158041854414/photo/1",
         "https://x.com/HIGHER_twt/status/2135201158041854414/photo/2",
         "https://x.com/HIGHER_twt/status/2135201158041854414/photo/3"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135337051209834576",
+      "title": "X 公告候选 · @soundwave_korea",
+      "store": "@soundwave_korea",
+      "type": "unit",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/soundwave_korea/status/2135337051209834576",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135337051209834576",
+      "source_urls": [
+        "https://x.com/soundwave_korea/status/2135337051209834576",
+        "https://x.com/ATEEZofficial/status/2135337434439447031"
+      ],
+      "published": "2026-12-22T11:30:00.000Z",
+      "application_urls": [
+        "https://bit.ly/4k2EDwb",
+        "https://twitter.com/soundwave_korea/status/2134876956894396686"
       ],
       "rule_parsed": true,
       "start": null,
