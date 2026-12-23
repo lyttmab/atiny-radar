@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:23:37.866706+00:00",
+  "updated": "2026-12-23T21:16:27.569515+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 2 条新增候选"
+      "status": "扫描成功 · 1 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 23 条公告"
+      "status": "已处理 24 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -2201,6 +2201,33 @@
       "published": "2026-12-23T09:33:04.000Z",
       "application_urls": [
         "https://youtu.be/VIR-hDSMABQ"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2135707845392015468",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": [
+        "Jongho"
+      ],
+      "url": "https://x.com/ATEEZofficial/status/2135707845392015468",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2135707845392015468",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2135707845392015468",
+        "https://x.com/ATEEZofficialjp/status/2135707899813068851"
+      ],
+      "published": "2026-12-23T12:03:24.000Z",
+      "application_urls": [
+        "https://youtu.be/B5eAiGl9-Mw"
       ],
       "rule_parsed": true,
       "start": null,
