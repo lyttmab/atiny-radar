@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-24T11:23:09.924310+00:00",
+  "updated": "2026-12-24T21:15:20.550695+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
       "url": "https://ateez-official.jp/contents/news/live",
-      "status": "扫描成功 · 3 条新增候选"
+      "status": "扫描成功 · 2 条新增候选"
     },
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 7 条新增候选"
+      "status": "扫描成功 · 1 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 30 条公告"
+      "status": "已处理 31 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -2431,6 +2431,36 @@
       "published": "2026-12-24T07:04:55.000Z",
       "application_urls": [
         "https://youtu.be/ubBdH9Itt1w"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136133449690001800",
+      "title": "特殊互动活动 · @kpopstorecokr1",
+      "store": "@kpopstorecokr1",
+      "type": "special",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/kpopstorecokr1/status/2136133449690001800",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136133449690001800",
+      "source_urls": [
+        "https://x.com/kpopstorecokr1/status/2136133449690001800",
+        "https://x.com/ATEEZofficial/status/2136133834529968503"
+      ],
+      "published": "2026-12-24T16:14:36.000Z",
+      "application_urls": [
+        "http://url.kr/44b859",
+        "https://twitter.com/i/status/2135903284103671833",
+        "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/1",
+        "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/2",
+        "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/3",
+        "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/4"
       ],
       "rule_parsed": true,
       "start": null,
