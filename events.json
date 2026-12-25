@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:27:40.548970+00:00",
+  "updated": "2026-12-25T21:16:14.887263+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 5 条新增候选"
+      "status": "扫描成功 · 0 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 33 条公告"
+      "status": "已处理 32 条公告"
     },
     {
       "name": "AI 公告解析",
