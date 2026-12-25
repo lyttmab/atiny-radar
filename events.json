@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:15:20.550695+00:00",
+  "updated": "2026-12-25T11:27:40.548970+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 1 条新增候选"
+      "status": "扫描成功 · 5 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 31 条公告"
+      "status": "已处理 33 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -2461,6 +2461,136 @@
         "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/2",
         "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/3",
         "https://x.com/kpopstorecokr1/status/2136133449690001800/photo/4"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136326068487471262",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2136326068487471262",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136326068487471262",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2136326068487471262"
+      ],
+      "published": "2026-12-25T05:00:00.000Z",
+      "application_urls": [
+        "http://bit.ly/4jXLU1u",
+        "http://bit.ly/4k7VAoT",
+        "https://bit.ly/4jXLU1u"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136401581880873092",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2136401581880873092",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136401581880873092",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2136401581880873092",
+        "https://x.com/ATEEZofficialjp/status/2136401869736144900"
+      ],
+      "published": "2026-12-25T10:00:04.000Z",
+      "application_urls": [
+        "https://youtu.be/HEYYrl6DilY"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136312392665776581",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficial/status/2136312392665776581",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136312392665776581",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2136312392665776581",
+        "https://x.com/ATEEZofficialjp/status/2136342767035109655"
+      ],
+      "published": "2026-12-25T04:05:39.000Z",
+      "application_urls": [
+        "https://bit.ly/4unOIZm",
+        "https://vt.tiktok.com/ZSt1cQNtt/",
+        "https://youtu.be/V81JpqloLlU"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136295900423311528",
+      "title": "X 公告候选 · @ATEEZofficial",
+      "store": "@ATEEZofficial",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": [
+        "Hongjoong"
+      ],
+      "url": "https://x.com/ATEEZofficial/status/2136295900423311528",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136295900423311528",
+      "source_urls": [
+        "https://x.com/ATEEZofficial/status/2136295900423311528",
+        "https://x.com/ATEEZofficialjp/status/2136342759393067011"
+      ],
+      "published": "2026-12-25T03:00:07.000Z",
+      "application_urls": [
+        "https://youtu.be/JYsuIfz0Qis"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136341184175878642",
+      "title": "X 公告候选 · @ATEEZofficialjp",
+      "store": "@ATEEZofficialjp",
+      "type": "ticket",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZofficialjp/status/2136341184175878642",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136341184175878642",
+      "source_urls": [
+        "https://x.com/ATEEZofficialjp/status/2136341184175878642"
+      ],
+      "published": "2026-12-25T06:00:04.000Z",
+      "application_urls": [
+        "https://ateez-official.jp/contents/1140214",
+        "https://x.com/ATEEZofficialjp/status/2136341184175878642/photo/1"
       ],
       "rule_parsed": true,
       "start": null,
