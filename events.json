@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:55:07.995527+00:00",
+  "updated": "2026-12-26T20:05:12.325287+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -14,7 +14,7 @@
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 32 条公告"
+      "status": "已处理 31 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -2620,6 +2620,32 @@
         "https://x.com/Makestarcorp/status/2136643158133858753/photo/2",
         "https://x.com/Makestarcorp/status/2136643158133858753/photo/3",
         "https://x.com/Makestarcorp/status/2136643158133858753/photo/4"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2136776382550348142",
+      "title": "X 公告候选 · @ATEEZ_STAFF_JP",
+      "store": "@ATEEZ_STAFF_JP",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ATEEZ_STAFF_JP/status/2136776382550348142",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2136776382550348142",
+      "source_urls": [
+        "https://x.com/ATEEZ_STAFF_JP/status/2136776382550348142",
+        "https://x.com/ATEEZofficialjp/status/2136779582368080018"
+      ],
+      "published": "2026-12-26T10:49:23.000Z",
+      "application_urls": [
+        "https://www.oricon.co.jp/rank/ja/d/2026-12-25/?ref_cd=jstw007",
+        "https://x.com/ATEEZ_STAFF_JP/status/2136776382550348142/photo/1"
       ],
       "rule_parsed": true,
       "start": null,
