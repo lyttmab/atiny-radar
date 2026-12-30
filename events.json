@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:11:16.339412+00:00",
+  "updated": "2026-12-30T11:46:31.697570+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 0 条新增候选"
+      "status": "扫描成功 · 10 条新增候选 · ATEEZofficial 达到分页上限"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 31 条公告"
+      "status": "已处理 35 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -3008,6 +3008,289 @@
       "published": "2026-12-29T10:03:14.000Z",
       "application_urls": [
         "https://youtu.be/Z58dKi32Hrw"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138082390614651269",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/StudioK_twt/status/2138082390614651269",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138082390614651269",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138082390614651269",
+        "https://x.com/ATEEZofficial/status/2138138172584607816"
+      ],
+      "published": "2026-12-30T01:19:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138082390614651269/photo/1",
+        "https://youtu.be/T6QO7l4nFNw"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138082138977452406",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/StudioK_twt/status/2138082138977452406",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138082138977452406",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138082138977452406",
+        "https://x.com/ATEEZofficial/status/2138138164258820199"
+      ],
+      "published": "2026-12-30T01:18:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138082138977452406/photo/1",
+        "https://youtu.be/0cLStd7_lmM"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138081887495295283",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/StudioK_twt/status/2138081887495295283",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138081887495295283",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138081887495295283",
+        "https://x.com/ATEEZofficial/status/2138138155123679607"
+      ],
+      "published": "2026-12-30T01:17:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138081887495295283/photo/1",
+        "https://youtu.be/sKmv5JjTtok"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138112589788037170",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/StudioK_twt/status/2138112589788037170",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138112589788037170",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138112589788037170",
+        "https://x.com/ATEEZofficial/status/2138138090296533397"
+      ],
+      "published": "2026-12-30T03:19:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138112589788037170/photo/1",
+        "https://youtu.be/uDzkCqWX9qs"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138112338083352901",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/StudioK_twt/status/2138112338083352901",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138112338083352901",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138112338083352901",
+        "https://x.com/ATEEZofficial/status/2138138082042126529"
+      ],
+      "published": "2026-12-30T03:18:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138112338083352901/photo/1",
+        "https://youtu.be/JwxHYW7eGCc"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138112086567997655",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/StudioK_twt/status/2138112086567997655",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138112086567997655",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138112086567997655",
+        "https://x.com/ATEEZofficial/status/2138138070797238562"
+      ],
+      "published": "2026-12-30T03:17:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138112086567997655/photo/1",
+        "https://youtu.be/xi7-l_noZJU"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138096987023249665",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "all",
+      "url": "https://x.com/StudioK_twt/status/2138096987023249665",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138096987023249665",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138096987023249665",
+        "https://x.com/ATEEZofficial/status/2138138028497657930"
+      ],
+      "published": "2026-12-30T02:17:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138096987023249665/photo/1",
+        "https://youtu.be/0Rgdb1zwXaw",
+        "https://youtu.be/5LKFQBqWIu4",
+        "https://youtu.be/6sB5IWDj-kk",
+        "https://youtu.be/BBNdcrPszQE",
+        "https://youtu.be/FfsMAiEAmW0",
+        "https://youtu.be/RjPAZxaGp-E",
+        "https://youtu.be/eR96PlBehcU",
+        "https://youtu.be/g90BiPYz1w4"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138096735268344237",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "all",
+      "url": "https://x.com/StudioK_twt/status/2138096735268344237",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138096735268344237",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138096735268344237",
+        "https://x.com/ATEEZofficial/status/2138138018347417620"
+      ],
+      "published": "2026-12-30T02:16:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138096735268344237/photo/1",
+        "https://youtu.be/0Ga6CUPej7U",
+        "https://youtu.be/3evSdLtlwRk",
+        "https://youtu.be/JbaX9NS9tE0",
+        "https://youtu.be/Jj6Fn4BweKA",
+        "https://youtu.be/TsftPxjoZ8I",
+        "https://youtu.be/bYNDqms6KXk",
+        "https://youtu.be/e-t74R8CHsk",
+        "https://youtu.be/xJfkvKkxcnY"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138096485413646509",
+      "title": "X 公告候选 · @StudioK_twt",
+      "store": "@StudioK_twt",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "all",
+      "url": "https://x.com/StudioK_twt/status/2138096485413646509",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138096485413646509",
+      "source_urls": [
+        "https://x.com/StudioK_twt/status/2138096485413646509",
+        "https://x.com/ATEEZofficial/status/2138138008515919978"
+      ],
+      "published": "2026-12-30T02:15:00.000Z",
+      "application_urls": [
+        "https://x.com/StudioK_twt/status/2138096485413646509/photo/1",
+        "https://youtu.be/-ZABWUDYPKY",
+        "https://youtu.be/MdLsFjU8SSw",
+        "https://youtu.be/WhLyB4ddPK8",
+        "https://youtu.be/fVRwI5X4wv0",
+        "https://youtu.be/foaQeUdr3E0",
+        "https://youtu.be/ibxrCuMRKsM",
+        "https://youtu.be/qirCH_Z0xPI",
+        "https://youtu.be/tyntVymbByg"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138107810282095075",
+      "title": "X 公告候选 · @kpopstorecokr1",
+      "store": "@kpopstorecokr1",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/kpopstorecokr1/status/2138107810282095075",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138107810282095075",
+      "source_urls": [
+        "https://x.com/kpopstorecokr1/status/2138107810282095075",
+        "https://x.com/ATEEZofficial/status/2138110778024894551"
+      ],
+      "published": "2026-12-30T03:00:00.000Z",
+      "application_urls": [
+        "http://url.kr/44b859",
+        "https://twitter.com/i/status/2137428339144945935",
+        "https://x.com/kpopstorecokr1/status/2138107810282095075/photo/1",
+        "https://x.com/kpopstorecokr1/status/2138107810282095075/photo/2"
       ],
       "rule_parsed": true,
       "start": null,
