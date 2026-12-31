@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:10:29.548721+00:00",
+  "updated": "2026-12-31T21:50:30.163119+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,7 +9,7 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 2 条新增候选"
+      "status": "扫描成功 · 1 条新增候选"
     },
     {
       "name": "免费文字规则解析",
@@ -3340,6 +3340,31 @@
       "published": "2026-12-31T06:00:16.000Z",
       "application_urls": [
         "https://twitter.com/ateezofficialjp/status/2136341184175878642"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138646711795151331",
+      "title": "X 公告候选 · @kbsImmortalSong",
+      "store": "@kbsImmortalSong",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/kbsImmortalSong/status/2138646711795151331",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138646711795151331",
+      "source_urls": [
+        "https://x.com/kbsImmortalSong/status/2138646711795151331",
+        "https://x.com/ATEEZofficial/status/2138668389770084417"
+      ],
+      "published": "2026-12-31T14:41:24.000Z",
+      "application_urls": [
+        "https://youtu.be/QA2azwQlL-E"
       ],
       "rule_parsed": true,
       "start": null,
