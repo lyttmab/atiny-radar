@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:50:30.163119+00:00",
+  "updated": "2027-01-01T12:40:03.622553+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -14,7 +14,7 @@
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 33 条公告"
+      "status": "已处理 29 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -3365,6 +3365,31 @@
       "published": "2026-12-31T14:41:24.000Z",
       "application_urls": [
         "https://youtu.be/QA2azwQlL-E"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2138802465776820677",
+      "title": "X 公告候选 · @ANITEEZinX",
+      "store": "@ANITEEZinX",
+      "type": "official",
+      "date": null,
+      "deadline": null,
+      "members": "unknown",
+      "url": "https://x.com/ANITEEZinX/status/2138802465776820677",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2138802465776820677",
+      "source_urls": [
+        "https://x.com/ANITEEZinX/status/2138802465776820677",
+        "https://x.com/ATEEZofficial/status/2138817334244753633"
+      ],
+      "published": "2027-01-01T01:00:19.000Z",
+      "application_urls": [
+        "https://x.com/ANITEEZinX/status/2138802465776820677/video/1"
       ],
       "rule_parsed": true,
       "start": null,
