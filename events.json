@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:11:43.391865+00:00",
+  "updated": "2027-01-02T11:21:24.754694+00:00",
   "sources": [
     {
       "name": "日本官网 LIVE",
@@ -9,12 +9,12 @@
     {
       "name": "X 官方账号扫描",
       "url": "https://x.com/ATEEZofficial",
-      "status": "扫描成功 · 0 条新增候选"
+      "status": "扫描成功 · 1 条新增候选"
     },
     {
       "name": "免费文字规则解析",
       "url": "https://github.com/lyttmab/atiny-radar/blob/main/rule_parser.py",
-      "status": "已处理 29 条公告"
+      "status": "已处理 28 条公告"
     },
     {
       "name": "AI 公告解析",
@@ -3390,6 +3390,34 @@
       "published": "2027-01-01T01:00:19.000Z",
       "application_urls": [
         "https://x.com/ANITEEZinX/status/2138802465776820677/video/1"
+      ],
+      "rule_parsed": true,
+      "start": null,
+      "result": null
+    },
+    {
+      "id": "x-2139315789392171314",
+      "title": "X 公告候选 · @ALLDAY_PROJECT",
+      "store": "@ALLDAY_PROJECT",
+      "type": "call",
+      "date": null,
+      "deadline": null,
+      "members": [
+        "Wooyoung"
+      ],
+      "url": "https://x.com/ALLDAY_PROJECT/status/2139315789392171314",
+      "notes": "免费规则解析 · 待核实。活动日期未能从正文明确识别。 请查看原始公告。",
+      "verified": false,
+      "origin": "x",
+      "canonical_post_id": "2139315789392171314",
+      "source_urls": [
+        "https://x.com/ALLDAY_PROJECT/status/2139315789392171314",
+        "https://x.com/ATEEZofficial/status/2139316354146795757"
+      ],
+      "published": "2027-01-02T11:00:05.000Z",
+      "application_urls": [
+        "https://x.com/ALLDAY_PROJECT/status/2139315789392171314/video/1",
+        "https://youtu.be/mjnHxxLvbkA"
       ],
       "rule_parsed": true,
       "start": null,
